@@ -55,10 +55,12 @@ This project is a bespoke digital presence designed for **Alhassan Gamal**, spec
 ## 🚀 Getting Started | البدء بالتنفيذ
 
 ### Prerequisites
+
 - Node.js (v18+)
 - npm or yarn
 
 ### Installation
+
 1. Clone the repository:
    ```bash
    git clone [repository-url]
@@ -77,6 +79,7 @@ This project is a bespoke digital presence designed for **Alhassan Gamal**, spec
 ## 💎 UI/UX Design Philosophy | فلسفة التصميم
 
 The website follows a **"Data-Glass"** aesthetic:
+
 - **Typographic Comfort**: Selected fonts specifically for "eye-comfort" over long reading sessions.
 - **Mesh Gradients**: Subtle, animated background gradients that move like data flow.
 - **Micro-interactions**: Every click and hover provides tactile, visual feedback.
