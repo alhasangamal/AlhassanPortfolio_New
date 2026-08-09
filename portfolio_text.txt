@@ -1,0 +1,569 @@
+Alhassan Gamal | Data Scientist & Strategic Analytics Expert
+Alhassan Gamal
+About
+Experience
+Projects
+Skills
+Booking
+Contact
+EN
+عربي
+AI & Data Specialist
+Welcome, I'm
+Alhassan Gamal
+Data Scientist & Strategic Analytics Ex
+Empowering organizations through data-driven intelligence. With 5+ years of experience in Machine Learning, Statistical Modeling, and Business Intelligence, I transform complex data into actionable insights that fuel innovation and strategic growth.
+Download CV
+See My Work
+→
+Live Data
+Analytics
+Neural Core
+AI Strategy
+The Journey So Far
+Combining technical rigor with a deep focus on business ROI and strategic innovation.
+Professional Evolution
+A Computer Science graduate with an Advanced Diploma in Artificial Intelligence and Machine Learning from the Information Technology Institute (ITI). With over 5 years of professional experience, I specialize in extracting high-value insights from complex datasets to drive strategic decision-making.
+I have successfully collaborated with startups and government entities, delivering data-driven solutions that optimize operations and foster innovation. My approach combines technical excellence with a deep understanding of business objectives to deliver measurable ROI.
+Beyond implementation, I am passionate about mentoring the next generation of data leaders. Since 2022, I’ve led training programs for several prestigious organizations:
+01
+AI & Power BI Instructor – SIG (Smart Investment Gateway), Oman
+02
+Power BI Instructor – Salam Air, Oman
+03
+AI & Data Science Instructor – Samsung Innovation Campus
+04
+Data Science Mentor – Machiefy & Array
+05
+AI for Juniors – Information Technology Institute (ITI), Egypt
+Strategic Data Architecture
+Machine Learning Lifecycle
+Advanced Analytics & BI
+Process Automation (n8n)
+Power BI and Artificial Intelligence in Economic Media
+Empowering corporate communication via SIG.
+Power BI and Artificial Intelligence in Economic Media
+Empowering corporate communication via SIG.
+Power BI and Artificial Intelligence in Economic Media
+Empowering corporate communication via SIG.
+Power BI and Artificial Intelligence in Economic Media
+Empowering corporate communication via SIG.
+Power BI and Artificial Intelligence in Economic Media
+Empowering corporate communication via SIG.
+Power BI and Artificial Intelligence in Economic Media
+Empowering corporate communication via SIG.
+Training on women's reporting in the Sultanate of Oman
+Training Ministry staff on evidence-based decision making.
+Training on women's reporting in the Sultanate of Oman
+Training Ministry staff on evidence-based decision making.
+Training on women's reporting in the Sultanate of Oman
+Training Ministry staff on evidence-based decision making.
+Training on women's reporting in the Sultanate of Oman
+Training Ministry staff on evidence-based decision making.
+Power BI and Artificial Intelligence in Economic Media
+Empowering corporate communication via SIG.
+Developing the Women's Report in the Sultanate of Oman
+Developing a data visualization of women in the Sultanate of Oman through the National Centre for Statistics and Information in the Sultanate of Oman.
+Women's Report in the Sultanate of Oman
+Data on women in the Sultanate of Oman is visualized through the National Centre for Statistics and Information in the Sultanate of Oman.
+Salam Air: BI Excellence
+Custom dashboard ecosystems for aviation logistics.
+Salam Air: BI Excellence
+Custom dashboard ecosystems for aviation logistics.
+Salam Air: BI Excellence
+Custom dashboard ecosystems for aviation logistics.
+Inspiring the Future
+Building AI literacy for the children at ITI.
+20+
+Impactful Projects
+15+
+Global Collaborations
+5+
+Years of Mastery
+5+
+Production AI Models
+Professional Experience
+A journey through data science roles where I've made significant impact
+Data Scientist
+National Centre for Statistics and Information
+Muscat, Oman
+2024 - Present
+Leading advanced data analytics initiatives by delivering high-impact strategic reports. I optimized multi-sector data processing workflows, significantly enhancing the national data infrastructure and decision-making capabilities.
+Key Achievements:
+Participated in the harmonization of complex national datasets, ensuring 100% cross-sector integrity.
+Engineered five foundational analytical frameworks adopted for high-level strategic directives.
+Architected interactive public intelligence platforms, increasing data transparency and citizen engagement.
+Catalyzed a 90% improvement in data reliability through automated validation and governance protocols.
+2024 - Present
+Data Analyst
+Al Ahly Tamkeen for Microfinance
+Cairo, Egypt
+2022 - 2024
+Orchestrated enterprise-level data modeling and QA initiatives, delivering real-time BI ecosystems that provided leadership with granular operational foresight.
+Key Achievements:
+Designed scalable data architectures to handle microfinance transaction volumes with high performance.
+Developed executive BI suites that drove a 30% increase in capital allocation efficiency.
+Implemented mission-critical ETL workflows, achieving near-perfect data accuracy across the organization.
+Identified key growth drivers and risk patterns through advanced predictive modeling of borrower lifecycles.
+Cultivated a data-driven culture by leading internal workshops on analytical best practices.
+2022 - 2024
+Data Analyst
+Fresh Electric for Home Appliances
+Cairo, Egypt
+2020 - 2021
+Leveraged statistical modeling to optimize marketing ROI and visualize market penetration trends.
+Key Achievements:
+Automated reporting pipelines, reclaiming 20+ hours of productivity per week.
+Built interactive Power BI dashboards to track real-time sales performance across diverse channels.
+Analyzed cross-channel marketing efficiency for 150+ regional distribution points.
+2020 - 2021
+Technical Skills
+Comprehensive expertise across the data science technology stack
+Programming Languages
+Python
+95%
+C++
+70%
+SQL
+92%
+Java
+70%
+R
+70%
+Machine Learning
+Scikit-learn
+80%
+TensorFlow
+70%
+PyTorch
+50%
+Keras
+70%
+Data Visualization
+Tableau
+60%
+Power BI
+90%
+Plotly
+80%
+D3.js
+70%
+Matplotlib
+90%
+Databases
+PostgreSQL
+80%
+MongoDB
+60%
+MSQL Server
+90%
+BigQuery
+60%
+Cloud Platforms
+AWS
+70%
+Docker
+70%
+Tools & Frameworks
+Jupyter
+95%
+Git
+80%
+Apache Spark
+70%
+Airflow
+82%
+Flask
+88%
+SSMS
+80%
+SSIS
+80%
+n8n
+80%
+Certifications & Achievements
+🏆
+AWS Certified Machine Learning Specialty
+Amazon Web Services
+2022
+🏆
+Data Science Foundations Specialization
+IBM
+2022
+🏆
+Deep Learning Specialization
+Coursera
+2022
+🏆
+Machine Learning Engineer Nanodegree
+Udacity
+2019
+Featured Projects
+A showcase of my data science projects spanning machine learning, analytics, and visualization
+All Projects
+Machine Learning
+Deep Learning
+Visualization
+Analytics
+Desktop
+Automation
+Explore Case Study
+Desktop
+Intelligent Flight Reservation Ecosystem
+A high-performance reservation system engineered in C++, focusing on robust booking logic and data persistence.
+C++
+OOP
+Console Interface
+45
+12
+Explore Case Study
+Desktop
+Image Processing with MATLAB
+Developed an image processing project using MATLAB to modify and transform images.
+MATLAB
+Image Processing Toolbox
+32
+8
+Explore Case Study
+Machine Learning
+Appliance Energy Prediction
+Built a machine learning model to predict household appliance energy consumption.
+Python
+Numpy
+Pandas
++3
+67
+23
+Explore Case Study
+Deep Learning
+ASL Recognition System
+Built a deep learning system to recognize ASL hand gestures in real time.
+Python
+TensorFlow
+OpenCV
++1
+89
+34
+Explore Case Study
+Analytics
+Wuzzuf Web Scraping
+Tool in Python to extract and analyze job listings from Wuzzuf.com.
+Python
+BeautifulSoup
+Pandas
++1
+28
+9
+Explore Case Study
+Machine Learning
+Customer Segmentation
+K-Means clustering to group customers by purchasing behavior.
+Python
+Scikit-learn
+Matplotlib
+156
+45
+Explore Case Study
+Visualization
+Forbes Billionaires 2022
+Interactive dashboard to explore Forbes 2022 Billionaires data.
+Python
+Plotly
+Dash
++1
+156
+45
+Explore Case Study
+Machine Learning
+Head Pose Estimation
+CNN-based regression model to estimate head pose angles.
+Python
+mediapipe
+TensorFlow
+156
+45
+Explore Case Study
+Desktop
+Bank System Project
+Developed a C console application simulating a bank management system with account creation, deposit, withdrawal, and fund transfer features. Implemented file handling for data persistence and ensured secure user transactions. Applied object-oriented programming principles for modular design.
+C
+OOP
+File I/O
+55
+20
+Explore Case Study
+Deep Learning
+Image Colorization with U-Net and GAN
+Built a deep learning system to colorize grayscale images using U-Net and GAN architectures. Trained models to perform image-to-image translation and enhance output realism. Applied TensorFlow and Keras to process data, train networks, and visualize results.
+Python
+Tensorflow / Kears
+Numpy & Matplotlib
++1
+55
+20
+Explore Case Study
+Deep Learning
+Distracted Driver Detection System
+Developed a CNN-based image classification model to detect distracted driver behaviors. Applied deep learning techniques for preprocessing, training, and evaluation using Python and TensorFlow. Created a prototype for real-time driver distraction monitoring to improve road safety.
+Python
+TensorFlow / Keras
+OpenCV
++1
+55
+20
+Explore Case Study
+Visualization
+Lamborghini BI Performance
+Power BI dashboard inspired by luxury supercar aesthetics.
+Power BI
+DAX
+Data Viz
+55
+20
+Explore Case Study
+Analytics
+Women in the Sultanate of Oman
+I’m proud to have been part of the team that implemented these reports last year, and also part of the team that developed and enhanced them this year. These bilingual reports (Arabic & English) present the most important indicators related to women in the Sultanate of Oman, covering key areas such as: Population, Health, Education, Labor Market, Social Protection, Community Participation, and Political Participation. The data used in these reports is available for download, allowing users and researchers to explore and analyze the indicators in more depth. It’s inspiring to see data being used to highlight progress and support informed decision-making for women’s empowerment in Oman. 🇴🇲
+Power BI
+DAX
+Data Visualization
+55
+20
+Explore Case Study
+Analytics
+BMW Sales
+Designed a high-impact Power BI dashboard showcasing revenue trends, top-selling models, and quantity sold. Delivered deep insights through visual analysis of sales by country and performance across sales channels. Enabled fast, informed decisions with real-time KPIs and smart filters in a sleek, intuitive UI.
+Power BI
+DAX
+Data Visualization
+55
+20
+Explore Case Study
+Analytics
+Car Rental
+Built a multi-page Power BI dashboard for a car rental business, analyzing revenue, rentals, and fleet utilization. Features top-performing cars, booking status breakdowns, and smart filtering by make and rental type. Applied advanced DAX, drill-throughs, and intuitive UI design to deliver role-specific, actionable insights.
+Power BI
+DAX
+Data Visualization
+55
+20
+Explore Case Study
+Analytics
+Travel Dashboard
+Created an interactive Power BI dashboard for a travel agency, showcasing KPIs for revenue, bookings, and conversion rates. Visualizes trends by package type, destination, and payment mode, with agent performance insights. Includes deep-dive booking analysis with customer segmentation and membership-level breakdowns.
+Power BI
+DAX
+Data Visualization
+55
+20
+Explore Case Study
+Analytics
+Hospital ER
+Developed a Power BI dashboard to optimize hospital ER operations by tracking patient volume, wait times, and satisfaction levels. Highlights include peak-hour trends, departmental bottlenecks, and referral-based wait time analysis. Supports real-time decision-making to improve patient flow, resource allocation, and overall care quality.
+Power BI
+DAX
+Data Visualization
+55
+20
+Explore Case Study
+Analytics
+IT Operations & Service Quality Power BI project
+Built a Power BI dashboard to enhance IT service quality by tracking SLA compliance and ticket resolution efficiency. Analyzed ticket priorities to optimize resource allocation and ensure high-priority issues are promptly addressed. Delivered actionable insights to improve IT support performance and align with industry standards and user expectations.
+Power BI
+DAX
+Data Visualization
+55
+20
+Explore Case Study
+Automation
+AI Hunter Job Agent
+AI-powered job search agent that finds latest Data & AI roles.
+n8n
+Gemini AI
+Telegram API
+55
+20
+Explore Case Study
+Automation
+Weather Notification System
+Automated system that delivers scheduled weather updates via Telegram.
+n8n
+Weather API
+Telegram API
+55
+20
+Explore Case Study
+Automation
+AI Agent for Lunch Meals
+AI-agent for daily meal suggestions based on preferences.
+n8n
+Gemini AI
+JavaScript
+55
+20
+Daily Learnings
+AI Insights & Notes
+A glimpse into my continuous research and technical discoveries.
+Feb 05, 2026
+Analytics
+Power BI & Artificial Intelligence in Economic Media
+I’m pleased to share my recent experience as a trainer in the Executive Program for Capacity Building in Economic Media and Corporate Communication, held on January 25–26, 2026, at Crowne Plaza – Muscat.
+Read Analysis
+Feb 05, 2026
+Analytics
+Women in Sultanate of Oman Dashboard Training
+Conducted an intensive training session for the Ministry of Social Development staff on the "Women in the Sultanate of Oman" dashboard. The program focused on leveraging data analytics to support women's empowerment initiatives and facilitate evidence-based policy making through interactive visualization tools.
+Read Analysis
+Dec 31, 2025
+Automation
+AI Hunter – Smart Job Hunting Agent
+Recently, I built an AI agent using n8n that automates the job search process.
+Read Analysis
+Oct 18, 2025
+Analytics
+Empowering Women with Data
+I’m proud to have implemented reports focused on Omani women’s empowerment.
+Read Analysis
+June 28, 2025
+Analytics
+Car Rental Intel with Power BI
+Dashboard built to deliver actionable insights for a car rental business.
+Read Analysis
+March 28, 2025
+Analytics
+Emergency Room Efficiency
+Healthcare analytics project managing patient flow and wait times.
+Read Analysis
+Jan 6, 2024
+Machine Learning
+Customer Segmentation Project
+Notebook focused on K-means and PCA for identifying customer groups.
+Read Analysis
+Jan 4, 2024
+Desktop Application
+AGF Translator Project
+Desktop translation app built with Python and Tkinter.
+Read Analysis
+Sep 9, 2022
+Machine Learning
+AWS ML Certification
+Successfully achieved the AWS Machine Learning Specialty certificate.
+Read Analysis
+Aug 15, 2022
+Deep Learning
+Film Colorization Project
+Deep learning project for graduation from ITI-AI program.
+Read Analysis
+June 15, 2022
+Statistics,Machine Learning
+What is a Classifier?
+ML model used to discriminate objects based on specific features.
+Read Analysis
+May 15, 2022
+Analytics
+Forbes Billionaires Dashboard
+Python program (Dash-Plotly) visualizing billionaire data.
+Read Analysis
+March 15, 2022
+Machine Learning
+Customer Segmentation Practice
+ML models grouping customers reflecting similarities in clusters.
+Read Analysis
+1
+Select Mtg
+2
+Your Info
+3
+Confirmed
+Book an AI Strategy Session
+Partner with me to solve your most pressing data challenges. Let's build your roadmap for AI implementation and automation.
+Select a Day
+February 2026
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+Select a Time
+9:00 AM
+10:00 AM
+11:00 AM
+12:00 PM
+1:00 PM
+2:00 PM
+3:00 PM
+4:00 PM
+5:00 PM
+6:00 PM
+7:00 PM
+8:00 PM
+9:00 PM
+Next Step
+Virtual consultation via Jitsi Meet
+Start the Conversation
+Transforming data into your next strategic advantage. I’m ready to help you architect an AI ecosystem that delivers measurable ROI.
+Let’s Connect
+Whether you have a specific project in mind or just want to explore the possibilities of data-driven growth, I’m always open to discussing how tactical intelligence can move your business forward.
+Email
+alhassangamal19@gmail.com
+Direct Link
+(+968) 98054031 - (+20) 1033257024
+Base of Operations
+Muscat, Oman
+Professional Network
+Your Full Name
+Email
+Engagement Subject
+Context / Requirements
+Initiate Contact
+AG
+Alhassan Gamal
+AI & Data Strategy
+Bridging the gap between technical excellence and strategic business growth through advanced data science and AI-driven automation.
+Navigate
+About
+Experience
+Projects
+Skills
+Contact
+Key Solutions
+AI Strategy & ML
+Advanced Analytics
+Statistical Foresight
+Decision Intelligence
+Intelligent Automation
+Crafted with
+Alhassan Gamal
+System V1.2.0 • Online
+© 2025 Alhassan Gamal. All rights reserved.
+🤖
