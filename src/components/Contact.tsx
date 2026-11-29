@@ -1,16 +1,13 @@
 import { useState, type CSSProperties, type FormEvent } from 'react';
 import { Check, Copy, Github, Linkedin, Mail, MessageCircle, Phone } from 'lucide-react';
-import emailjs from 'emailjs-com';
 import { useLang, type UIKey } from '../i18n';
 import { contact } from '../data/profile';
 import Section from './Section';
 
-// EmailJS IDs are public by design (they identify the sender template, not a secret).
-const EMAILJS = {
-  service: import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_a0zfpnh',
-  template: import.meta.env.VITE_EMAILJS_CONTACT_TEMPLATE_ID || 'template_0lwvvpo',
-  key: import.meta.env.VITE_EMAILJS_PUBLIC_KEY || 'YniNB4JxcJiMAQTai',
-};
+// Messages are delivered as a normal email by FormSubmit (no account or API key needed).
+// The very first message triggers a one-time "Activate form" email to the inbox below.
+const INBOX = import.meta.env.VITE_CONTACT_EMAIL || contact.email;
+const ENDPOINT = `https://formsubmit.co/ajax/${encodeURIComponent(INBOX)}`;
 
 const topics: UIKey[] = ['topic.role', 'topic.project', 'topic.consult', 'topic.training', 'topic.other'];
 
@@ -41,12 +38,21 @@ export default function Contact() {
 
     setStatus('sending');
     try {
-      await emailjs.send(
-        EMAILJS.service,
-        EMAILJS.template,
-        { name: data.name, email: data.email, subject: data.subject, message: data.message },
-        EMAILJS.key,
-      );
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          name: data.name.trim(),
+          email: data.email.trim(), // FormSubmit uses this as the reply-to address
+          topic: data.subject,
+          message: data.message.trim(),
+          _subject: `Portfolio: ${data.subject} — ${data.name.trim()}`,
+          _template: 'box',
+          _captcha: 'false',
+        }),
+      });
+      const out = (await res.json().catch(() => ({}))) as { success?: string | boolean };
+      if (!res.ok || String(out.success) !== 'true') throw new Error('send failed');
       form.reset();
       setStatus('sent');
     } catch {

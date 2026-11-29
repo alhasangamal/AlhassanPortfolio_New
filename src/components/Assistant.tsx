@@ -77,13 +77,16 @@ function Markdown({ text, onNavigate }: { text: string; onNavigate: () => void }
 }
 
 /* ---------- component ---------- */
+// Live Claude answers only when explicitly enabled at build time; otherwise answer from the site data.
+const LIVE = import.meta.env.VITE_ASSISTANT_LIVE === 'true';
+
 export default function Assistant() {
   const { t, lang, dir } = useLang();
   const [open, setOpen] = useState(false);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [input, setInput] = useState('');
   const [busy, setBusy] = useState(false);
-  const [offline, setOffline] = useState(false);
+  const [offline, setOffline] = useState(!LIVE);
   const listRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const abortRef = useRef<AbortController | null>(null);
@@ -224,7 +227,7 @@ export default function Assistant() {
           </span>
           <div className="min-w-0 flex-1">
             <p className="text-sm font-medium leading-tight">{t('ai.title')}</p>
-            <p className="truncate text-xs text-muted">{offline ? t('ai.offline') : t('ai.sub')}</p>
+            <p className="truncate text-xs text-muted">{offline && LIVE ? t('ai.offline') : t('ai.sub')}</p>
           </div>
           {msgs.length > 0 && (
             <button type="button" onClick={reset} aria-label={t('ai.reset')} title={t('ai.reset')} className="grid h-8 w-8 place-items-center rounded-full text-muted hover:bg-paper2 hover:text-ink">
