@@ -1,93 +1,36 @@
-# 🚀 Alhassan Gamal | AI & Data Science Portfolio
+# Alhassan Gamal — Portfolio
 
-<div align="center">
-  <img src="public/favicon.ico" width="100" height="100" />
-  <p align="center">
-    <strong>A high-performance, bilingual professional portfolio for a Data Scientist & AI Expert.</strong>
-  </p>
-  <p align="center">
-    <a href="#-key-features">Key Features</a> •
-    <a href="#-tech-stack">Tech Stack</a> •
-    <a href="#-getting-started">Getting Started</a> •
-    <a href="#-uiux-highlights">UI/UX Highlights</a>
-  </p>
-  <p align="center">
-    <img src="https://img.shields.io/badge/Bilingual-English%20%2F%20Arabic-indigo" />
-    <img src="https://img.shields.io/badge/UI/UX-Premium%20Glassmorphism-cyan" />
-    <img src="https://img.shields.io/badge/Tech-React%20%2B%20TS%20%2B%20Tailwind-blue" />
-  </p>
-</div>
+Bilingual (English / Arabic, full RTL) portfolio with light/dark themes and an AI assistant that answers questions from the site's own content.
 
----
+## Run locally
 
-## 🌍 Overview | نظرة عامة
+```bash
+npm install
+npm run dev        # http://localhost:5173 (also serves /api/chat)
+npm run typecheck && npm run lint && npm run build
+```
 
-This project is a bespoke digital presence designed for **Alhassan Gamal**, specializing in AI and Data Science. It features a unique "Data-Glass" aesthetic that combines technical rigor with smooth, premium interactions. The entire platform is fully localized in **English** and **Arabic**, providing a seamless experience for global and regional audiences.
+## Intro hero ("Laptop Dive")
 
-هذا المشروع هو واجهة رقمية متطورة مصممة خصيصاً لـ **الحسن جمال**، المتخصص في مجالات الذكاء الاصطناعي وعلوم البيانات. يتميز الموقع بتصميم "Data-Glass" الذي يجمع بين الدقة التقنية وسلاسة التفاعل، مع دعم كامل للغتين **العربية والإنجليزية**.
+The first screen (`src/components/DiveHero.tsx` + `dive.css`) is an interactive intro: scrolling pushes the camera into the laptop, which then shows case studies with a ticket card and prev/next controls. After the last case the page continues into the rest of the site. The full design brief, including prompts for generating a photo/video version later, is in [`docs/hero-brief.md`](docs/hero-brief.md). The transparent portrait `public/img/portrait-cut.webp` was made with `scripts/cutout-portrait.py`.
 
----
+## Editing content
 
-## ✨ Key Features | المميزات الرئيسية
+Everything the site says lives in **`src/data/profile.ts`** — experience, training, projects, skills, certifications, photos and LinkedIn posts, each in English and Arabic. The page, the offline assistant and the AI assistant all read from that one file, so update it there and every surface stays consistent. Headline numbers (years, employers, projects) are calculated from the data.
 
-- **🌐 Deep Localization**: Full RTL/LTR support with language-specific typography (Inter/Plus Jakarta Sans for English, Readex Pro/Vazirmatn for Arabic).
-- **🎨 Premium Visual Identity**: Custom-coded SVG Logo with dynamic `draw` animations and neural network symbolism.
-- **⏳ Advanced Loading Experience**: A brand-themed loading sequence that initializes the user experience with high impact.
-- **📅 Interactive Booking System**: A multi-step consultation scheduling system with real-time availability persistence handled via `localStorage`.
-- **🛡️ Secure CRM Dashboard**: A built-in administrative interface to manage and review bookings.
-- **🤖 Intelligence Layers**: Integrated AI Insights section and a responsive ChatBot system.
-- **📈 Professional Polish**: Smooth-scroll navigation, glassmorphism UI elements, and performance-optimized asset loading.
+Images live in `public/img/` (`portrait.jpg`, `teaching/`, `work/`).
 
----
+## AI assistant
 
-## 🛠️ Tech Stack | التقنيات المستخدمة
+- `api/chat.ts` is a Vercel serverless function; the logic is in `server/chat.ts`.
+- It calls Claude with the whole portfolio as grounding (built by `src/data/knowledge.ts`), streams the answer, caches the prompt, and is told never to invent facts.
+- Set `ANTHROPIC_API_KEY` in Vercel → Project → Settings → Environment Variables (and in `.env` for local dev). `ANTHROPIC_MODEL` is optional.
+- With no key, or if the API is unreachable, the widget switches to **quick-answer mode** (`src/lib/localAnswer.ts`) and still answers from site data in both languages.
 
-- **Frontend**: [React.js](https://reactjs.org/) (Functional Components, Hooks)
-- **Language**: [TypeScript](https://www.typescriptlang.org/) for robust type safety.
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/) with a custom design system and "Data-Glass" tokens.
-- **Icons**: [Lucide-React](https://lucide.dev/) for consistent, modern iconography.
-- **Animations**: [AOS](https://michalsnik.github.io/aos/) (Animate On Scroll) & Custom CSS Keyframes.
-- **Routing**: Lightweight Hash-based navigation for maximum reliability.
-- **Email Service**: [EmailJS](https://www.emailjs.com/) integration for direct contact and booking notifications.
+## Contact form
 
----
+Sends through EmailJS. IDs can be set with the `VITE_EMAILJS_*` variables in `.env.example`; the current IDs are used as defaults. If sending fails, visitors are shown your email address.
 
-## 🚀 Getting Started | البدء بالتنفيذ
+## Stack
 
-### Prerequisites
-
-- Node.js (v18+)
-- npm or yarn
-
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone [repository-url]
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Runtime Environment:
-   ```bash
-   npm run dev
-   ```
-
----
-
-## 💎 UI/UX Design Philosophy | فلسفة التصميم
-
-The website follows a **"Data-Glass"** aesthetic:
-
-- **Typographic Comfort**: Selected fonts specifically for "eye-comfort" over long reading sessions.
-- **Mesh Gradients**: Subtle, animated background gradients that move like data flow.
-- **Micro-interactions**: Every click and hover provides tactile, visual feedback.
-- **Consistent Branding**: The "AG" neural logo is present from the loading screen to the footer, reinforcing professional identity.
-
----
-
-<div align="center">
-  <p>Crafted with Precision by Alhassan Gamal</p>
-  <p>© 2026 All Rights Reserved</p>
-</div>
+React 18 · TypeScript · Vite · Tailwind CSS · lucide-react · Anthropic SDK · EmailJS. Fonts: Fraunces, IBM Plex Sans / Mono / Sans Arabic.

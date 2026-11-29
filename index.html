@@ -1,31 +1,57 @@
 <!doctype html>
-<html lang="en">
-
-<head>
+<html lang="en" dir="ltr">
+  <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alhassan Gamal | Data Scientist & AI Expert</title>
-
-    <!-- SEO Meta Tags -->
-    <meta name="description"
-        content="Alhassan Gamal - Data Scientist & AI Expert. Specializing in Machine Learning, Business Intelligence, and Data Strategy." />
-    <meta name="keywords"
-        content="Data Scientist, AI Expert, Machine Learning, Alhassan Gamal, Business Intelligence, Data Strategy, Python, SQL, Power BI, Portfolio" />
+    <title>Alhassan Gamal — Data Scientist & Analytics Lead</title>
+    <meta name="description" content="Alhassan Gamal is a data scientist based in Muscat, Oman, working across oil & gas, national statistics and finance — Power BI, SQL, Python, machine learning and AI automation." />
     <meta name="author" content="Alhassan Gamal" />
-    <meta name="theme-color" content="#6366F1" />
+    <meta name="theme-color" content="#f7faff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Font Optimization -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Alhassan Gamal — Data Scientist & Analytics Lead" />
+    <meta property="og:description" content="Dashboards, models and automations that people actually use to decide." />
+    <meta property="og:image" content="/img/portrait-hd.jpg" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="/img/portrait-cut.webp" />
     <link
-        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Inter:wght@100..900&family=Readex+Pro:wght@200..700&family=Vazirmatn:wght@100..900&display=swap"
-        rel="stylesheet">
-</head>
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Aref+Ruqaa:wght@700&family=Caveat+Brush&family=Inter+Tight:wght@400..900&family=Fraunces:opsz,wght,SOFT@9..144,300..700,0..100&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,300..700;1,400&display=swap"
+      rel="stylesheet"
+    />
 
-<body>
+    <script>
+      // Apply saved theme/language before first paint to avoid a flash.
+      (function () {
+        try {
+          var t = localStorage.getItem('theme');
+          if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', t);
+          var l = localStorage.getItem('lang');
+          if (l === 'ar') { document.documentElement.lang = 'ar'; document.documentElement.dir = 'rtl'; }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Alhassan Gamal",
+        "alternateName": "الحسن جمال",
+        "jobTitle": "Data Scientist",
+        "address": { "@type": "PostalAddress", "addressLocality": "Muscat", "addressCountry": "OM" },
+        "sameAs": ["https://www.linkedin.com/in/alhasan-gamal-480473173/", "https://github.com/alhasangamal"]
+      }
+    </script>
+  </head>
+  <body>
     <div id="root"></div>
+    <noscript>
+      <p style="padding:2rem;font-family:sans-serif">Alhassan Gamal — Data Scientist. Email: alhasangamal19@gmail.com · LinkedIn: linkedin.com/in/alhasan-gamal-480473173</p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
-</body>
-
+  </body>
 </html>
