@@ -22,7 +22,7 @@ export const person = {
     en: 'Every project starts with a question someone is stuck on — and ends with something they open every morning: a Power BI report, a pipeline that refreshes itself, or a model that explains when to trust it.',
     ar: 'كل مشروع يبدأ بسؤال عالق لدى أحدهم، وينتهي بشيء يفتحه كل صباح: تقرير Power BI، أو خط بيانات يحدّث نفسه، أو نموذج يشرح متى يمكن الوثوق به.',
   } as L,
-  location: { en: 'Muscat, Oman', ar: 'مسقط، سلطنة عُمان' } as L,
+  location: { en: 'United Arab Emirates', ar: 'الإمارات العربية المتحدة' } as L,
   origin: { en: 'Cairo, Egypt', ar: 'القاهرة، مصر' } as L,
   languages: { en: 'Arabic (native), English (professional)', ar: 'العربية (اللغة الأم)، الإنجليزية (مستوى مهني)' } as L,
   availability: {

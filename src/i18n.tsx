@@ -20,7 +20,7 @@ const ui = {
   'hero.cv': { en: 'Download CV', ar: 'تحميل السيرة الذاتية' },
   'hero.work': { en: 'See the work', ar: 'شاهد الأعمال' },
   'hero.ask': { en: 'Ask my AI assistant', ar: 'اسأل مساعدي الذكي' },
-  'hero.caption': { en: 'Muscat, Oman', ar: 'مسقط، عُمان' },
+  'hero.caption': { en: 'United Arab Emirates', ar: 'الإمارات العربية المتحدة' },
   'stat.years': { en: 'years in data', ar: 'سنوات في البيانات' },
   'stat.employers': { en: 'employers, 3 countries', ar: 'جهات عمل في 3 دول' },
   'stat.training': { en: 'training engagements', ar: 'برامج تدريبية' },

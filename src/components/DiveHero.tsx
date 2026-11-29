@@ -161,7 +161,7 @@ const Badge = () => (
         {[
           ['NAME', 'A. GAMAL'],
           ['FOCUS', 'DATA & AI'],
-          ['BASE', 'MUSCAT, OM'],
+          ['BASE', 'UAE'],
           ['TOOLS', 'POWER BI · SQL · PY'],
         ].map(([k, v]) => (
           <div className="row" key={k}>
