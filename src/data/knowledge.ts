@@ -100,6 +100,8 @@ export function buildChunks(lang: Lang): Chunk[] {
         p.caseStudy && `${ar ? 'المشكلة' : 'Problem'}: ${p.caseStudy.problem[lang]}`,
         p.caseStudy && `${ar ? 'الحل' : 'Approach'}: ${p.caseStudy.approach[lang]}`,
         p.caseStudy && `${ar ? 'النتيجة' : 'Outcome'}: ${p.caseStudy.outcome[lang]}`,
+        ...(p.sections ?? []).map((sec) => `${sec.title[lang]}: ${sec.items.map((i) => i[lang]).join(' ')}`),
+        p.team && `${ar ? 'فريق العمل' : 'Team'}: ${p.team.map((m) => `${m.name[lang]} (${m.role[lang]})`).join('، ')}.`,
         ...links,
       ]
         .filter(Boolean)

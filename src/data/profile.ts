@@ -411,9 +411,91 @@ export type Project = {
   featured?: boolean;
   links: { code?: string; live?: string; download?: string };
   caseStudy?: { problem: L; approach: L; outcome: L };
+  /** Extra detail blocks shown in the project dialog (my role, components, challenges). */
+  sections?: { title: L; items: L[] }[];
+  /** Photos shown in the project dialog. */
+  gallery?: { src: string; caption: L }[];
+  /** People who worked on it with me. */
+  team?: { name: L; role: L }[];
 };
 
 export const projects: Project[] = [
+  {
+    id: 'kangaroo-soft',
+    featured: true,
+    title: { en: 'Kangaroo Soft — Cheque Printing & Management', ar: 'Kangaroo Soft — نظام طباعة وإدارة الصكوك' },
+    summary: {
+      en: 'An enterprise system that runs the full life cycle of bank cheques for Wahda Bank in Libya — from the branch print request, through central printing and hand-over, to cashing and electronic verification.',
+      ar: 'نظام مؤسسي متكامل يدير دورة حياة الصكوك البنكية لمصرف الوحدة في ليبيا بالكامل: من طلب الطباعة في الفرع، مروراً بالطباعة المركزية والتسليم للعميل، وصولاً إلى الصرف والتحقق الإلكتروني من صحة الصك.',
+    },
+    context: { en: 'Etqan Tech × Wahda Bank, Libya · 2026', ar: 'إتقان تِك × مصرف الوحدة، ليبيا · 2026' },
+    category: 'software',
+    stack: ['Oracle APEX', 'Oracle Database 19c', 'PL/SQL', 'ORDS', 'jsPDF', 'QR codes', 'Python'],
+    image: '/img/work/kangaroo-award-team.webp',
+    links: {},
+    caseStudy: {
+      problem: {
+        en: 'The bank needed one secure system for every step of a cheque’s life — requesting, printing, stock, hand-over, cashing and checking whether a cheque is genuine — shared by branches, print centres, warehouses and management, in Arabic and English.',
+        ar: 'احتاج المصرف إلى نظام واحد آمن لكل مراحل حياة الصك: الطلب والطباعة والمخزون والتسليم والصرف والتحقق من صحته، يخدم الفروع ومراكز الطباعة والمخازن والإدارة العليا، بالعربية والإنجليزية.',
+      },
+      approach: {
+        en: 'I designed and built the architecture: eight Oracle APEX applications on one Oracle 19c data model with a shared security and session layer, PL/SQL business logic, per-branch cheque numbering and QR-based anti-forgery verification.',
+        ar: 'صمّمت وبنيت البنية المعمارية: ثمانية تطبيقات Oracle APEX على نموذج بيانات واحد في Oracle 19c، مع طبقة أمان وجلسات موحّدة، ومنطق أعمال بـ PL/SQL، وترقيم صكوك مستقل لكل فرع، وتحقق مقاوم للتزوير عبر رمز QR.',
+      },
+      outcome: {
+        en: 'Delivered on-premise to Wahda Bank. Recognised by Etqan Tech with a Certificate of Appreciation and an award plaque (November 2026).',
+        ar: 'سُلّم لمصرف الوحدة على خوادمه الداخلية. وحصلت عنه على شهادة تقدير ودرع تكريم من إتقان تِك (نوفمبر 2026).',
+      },
+    },
+    sections: [
+      {
+        title: { en: 'My role', ar: 'دوري' },
+        items: [
+          { en: 'Designed the multi-application architecture and the roles-and-permissions model.', ar: 'تصميم البنية المعمارية للنظام متعدد التطبيقات وتحديد نموذج الأدوار والصلاحيات.' },
+          { en: 'Built the application pages in Oracle APEX and the database logic in PL/SQL (functions, procedures and triggers).', ar: 'بناء واجهات وصفحات التطبيقات في Oracle APEX وكتابة منطق قواعد البيانات بـ PL/SQL (دوال، إجراءات، ومشغّلات triggers).' },
+          { en: 'Designed cheque numbering per branch and book, and QR-based anti-forgery verification.', ar: 'تصميم آليات ترقيم الشيكات لكل فرع ودفتر، ونظام التحقق المقاوم للتزوير عبر رمز QR.' },
+          { en: 'Solved precise cheque print alignment in production.', ar: 'حل مشكلات الطباعة الدقيقة (محاذاة الشيك) على مستوى الإنتاج.' },
+          { en: 'Built one security and session system across all applications, with Arabic/English support.', ar: 'بناء نظام أمان وجلسات موحّد عبر كل التطبيقات، ودعم تعدد اللغات.' },
+          { en: 'Merged applications and roles into a single-employee app, and connected stock management with re-order alerts.', ar: 'دمج التطبيقات وتوحيد الأدوار (تطبيق "الموظف الواحد")، وتكامل إدارة المخازن مع تنبيهات إعادة الطلب.' },
+        ],
+      },
+      {
+        title: { en: 'The eight applications', ar: 'التطبيقات الثمانية' },
+        items: [
+          { en: 'Print Centre — central cheque printing, paper stock, stock-takes and destruction.', ar: 'Print Centre — الطباعة المركزية للشيكات، وإدارة مخزون الأوراق، والجرد، والإتلاف.' },
+          { en: 'Branch Portal — print requests, hand-over to customers, cashing and blocking lost books.', ar: 'Branch Portal — طلب الطباعة من الفروع، والتسليم للعملاء، والصرف، وحجب الدفاتر المفقودة.' },
+          { en: 'Cheque Studio — designing cheque print templates (dimensions, fields, fonts).', ar: 'Cheque Studio — تصميم وإدارة قوالب طباعة الشيكات (الأبعاد، الحقول، الخطوط).' },
+          { en: 'Static Editor — branches, printers, request permissions and numbering control.', ar: 'Static Editor — إدارة البيانات الثابتة: الفروع، الطابعات، صلاحيات الطلب، والتحكم في ترقيم الشيكات.' },
+          { en: 'Cheque Validator — checks a cheque as valid, lost or forged by cheque number, sheet number and QR.', ar: 'Cheque Validator — التحقق من صحة الشيك (صحيح / مفقود / مزوّر) عبر رقم الشيك ورقم الورقة والـ QR.' },
+          { en: 'Stock Manager — warehouses, stock monitoring and supply requests with instant alerts.', ar: 'Stock Manager — إدارة المخازن، ومراقبة المخزون، وطلبات التوريد مع تنبيهات فورية.' },
+          { en: 'Admin Console — users, roles, security and session settings.', ar: 'Admin Console — إدارة المستخدمين والأدوار وإعدادات الأمان والجلسات.' },
+          { en: 'Single-Employee App — request, print and hand-over in one role for small branches.', ar: 'Single-Employee App — تطبيق موحّد يدمج الطلب والطباعة والتسليم في دور واحد للفروع الصغيرة.' },
+        ],
+      },
+      {
+        title: { en: 'Technical challenges solved', ar: 'أبرز التحديات التقنية والحلول' },
+        items: [
+          { en: 'Cheque numbering: an independent counter per branch and book, 7- or 9-digit numbers depending on the route, with roll-over and restart per book while keeping the sequence intact.', ar: 'ترقيم الشيكات: عدّاد مستقل لكل فرع ودفتر، مع أرقام من 7 و 9 خانات حسب المسار، ومنطق تدوير العدّاد وإعادة البدء لكل دفتر مع ضمان التسلسل.' },
+          { en: 'Anti-forgery: a strong random value inside each cheque’s QR code, and a separate validator that returns valid, lost or forged without exposing sensitive data.', ar: 'التحقق ومقاومة التزوير: قيمة عشوائية قوية داخل رمز QR لكل شيك، مع تطبيق تحقق منفصل يُرجِع نتيجة (صحيح / مفقود / مزوّر) دون كشف بيانات حساسة.' },
+          { en: 'Print alignment: Chrome rescaled the PDF and broke alignment; a local silent printer (Python + SumatraPDF) now prints at exactly 100% with no dialogs.', ar: 'محاذاة الطباعة: كان متصفّح Chrome يُعيد قياس ملف الـ PDF ويُفسد محاذاة الشيك؛ والحل كان طابعاً صامتاً محلياً (Python + SumatraPDF) يطبع بدقة 100% بلا إعادة قياس ولا نوافذ حوار.' },
+          { en: 'Security and sessions: single-device sign-in that ends the old session, plus a configurable idle timeout, applied to every application.', ar: 'الأمان والجلسات: نظام موحّد (تسجيل دخول بجهاز واحد مع إنهاء الجلسة القديمة، ومهلة خمول قابلة للضبط) طُبّق على كل التطبيقات.' },
+          { en: 'Stock integration: automatic paper re-orders from the print centre to the warehouse, with exactly one alert per shortage via a scheduled check.', ar: 'تكامل المخازن: إعادة طلب أوراق تلقائية من مركز الطباعة إلى إدارة المخازن، مع تنبيه فوري واحد لكل حالة نقص (بلا تكرار) عبر فحص دوري مجدول.' },
+        ],
+      },
+    ],
+    team: [
+      { name: { en: 'Dr. Khaled Foda', ar: 'د. خالد فودة' }, role: { en: 'Project Manager', ar: 'مدير المشروع' } },
+      { name: { en: 'Eng. Amira', ar: 'م. أميرة' }, role: { en: 'Technical & Business Consultant', ar: 'استشارية تقنية وأعمال' } },
+      { name: { en: 'Eng. Youssef Galal', ar: 'م. يوسف جلال' }, role: { en: 'Business Consultant', ar: 'استشاري أعمال' } },
+    ],
+    gallery: [
+      { src: '/img/work/kangaroo-award-team.webp', caption: { en: 'Award ceremony at Etqan Tech with the project team', ar: 'حفل التكريم في إتقان تِك مع فريق المشروع' } },
+      { src: '/img/work/kangaroo-wahda-bank-team.webp', caption: { en: 'With the Wahda Bank team in Libya', ar: 'مع فريق مصرف الوحدة في ليبيا' } },
+      { src: '/img/work/kangaroo-award-plaque-handover.webp', caption: { en: 'Receiving the appreciation plaque', ar: 'استلام درع التكريم' } },
+      { src: '/img/work/kangaroo-plaque.webp', caption: { en: 'Plaque for the Kangaroo-Soft Chequebook Management System', ar: 'درع تكريم نظام Kangaroo-Soft لإدارة دفاتر الشيكات' } },
+      { src: '/img/work/kangaroo-certificate.webp', caption: { en: 'Certificate of Appreciation, Etqan Tech — November 2026', ar: 'شهادة تقدير من إتقان تِك — نوفمبر 2026' } },
+    ],
+  },
   {
     id: 'women-oman',
     featured: true,
@@ -842,6 +924,12 @@ export const stats = {
 
 /** Cases shown on the laptop screen in the hero "dive". Order matters; ids refer to `projects`. */
 export const diveCases: { id: string; title: L; key: L; line: L }[] = [
+  {
+    id: 'kangaroo-soft',
+    title: { en: 'Kangaroo Soft', ar: 'Kangaroo Soft' },
+    key: { en: '// cheque printing', ar: '// طباعة الصكوك' },
+    line: { en: '— eight Oracle APEX apps running the full cheque life cycle for Wahda Bank, Libya.', ar: '— ثمانية تطبيقات Oracle APEX تدير دورة حياة الصكوك كاملة لمصرف الوحدة في ليبيا.' },
+  },
   {
     id: 'women-oman',
     title: { en: 'Women in Oman', ar: 'المرأة في عُمان' },

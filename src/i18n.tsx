@@ -58,6 +58,8 @@ const ui = {
   'work.approach': { en: 'What I did', ar: 'ما قمت به' },
   'work.outcome': { en: 'Outcome', ar: 'النتيجة' },
   'work.stack': { en: 'Stack', ar: 'التقنيات' },
+  'work.team': { en: 'Worked with', ar: 'فريق العمل' },
+  'work.photos': { en: 'Photos', ar: 'صور' },
   'work.live': { en: 'Open live', ar: 'فتح العرض المباشر' },
   'work.code': { en: 'Source code', ar: 'الكود المصدري' },
   'work.download': { en: 'Download workflow', ar: 'تنزيل سير العمل' },
