@@ -1,4 +1,4 @@
-import { ArrowUpRight, Download, Github } from 'lucide-react';
+import { ArrowUpRight, Download, Github, Linkedin } from 'lucide-react';
 import { useLang } from '../i18n';
 import type { Project } from '../data/profile';
 
@@ -8,6 +8,7 @@ export default function ProjectLinks({ p, compact = false }: { p: Project; compa
     p.links.live && { href: p.links.live, label: t('work.live'), icon: ArrowUpRight },
     p.links.code && { href: p.links.code, label: t('work.code'), icon: Github },
     p.links.download && { href: p.links.download, label: t('work.download'), icon: Download },
+    p.links.post && { href: p.links.post, label: t('work.post'), icon: Linkedin },
   ].filter(Boolean) as { href: string; label: string; icon: typeof ArrowUpRight }[];
 
   if (!items.length) return compact ? <span className="text-xs text-muted">—</span> : <p className="text-sm text-muted">{t('work.internal')}</p>;

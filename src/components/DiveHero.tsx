@@ -22,6 +22,7 @@ const T = {
   next2: { en: 'case', ar: 'التالية' },
   read: { en: 'read the case study', ar: 'اقرأ دراسة الحالة' },
   live: { en: 'open live ↗', ar: 'العرض المباشر ↗' },
+  post: { en: 'LinkedIn post ↗', ar: 'منشور LinkedIn ↗' },
   leave: { en: 'full profile ↓', ar: 'الملف الكامل ↓' },
 } satisfies Record<string, L>;
 
@@ -718,6 +719,11 @@ export default function DiveHero() {
             {c.p.links.live && (
               <a href={c.p.links.live} target="_blank" rel="noopener noreferrer" tabIndex={mode === 'case' ? 0 : -1}>
                 {tt('live')}
+              </a>
+            )}
+            {!c.p.links.live && c.p.links.post && (
+              <a href={c.p.links.post} target="_blank" rel="noopener noreferrer" tabIndex={mode === 'case' ? 0 : -1}>
+                {tt('post')}
               </a>
             )}
           </div>

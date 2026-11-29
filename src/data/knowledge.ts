@@ -87,6 +87,7 @@ export function buildChunks(lang: Lang): Chunk[] {
       p.links.live && `${ar ? 'رابط مباشر' : 'Live'}: ${p.links.live}`,
       p.links.code && `${ar ? 'الكود' : 'Code'}: ${p.links.code}`,
       p.links.download && `${ar ? 'تنزيل' : 'Download'}: ${p.links.download}`,
+      p.links.post && `${ar ? 'منشور LinkedIn' : 'LinkedIn post'}: ${p.links.post}`,
     ].filter(Boolean);
     out.push({
       id: `project-${p.id}`,

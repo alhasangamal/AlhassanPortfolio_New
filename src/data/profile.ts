@@ -409,7 +409,7 @@ export type Project = {
   context?: L; // where it was done
   image?: string;
   featured?: boolean;
-  links: { code?: string; live?: string; download?: string };
+  links: { code?: string; live?: string; download?: string; post?: string };
   caseStudy?: { problem: L; approach: L; outcome: L };
   /** Extra detail blocks shown in the project dialog (my role, components, challenges). */
   sections?: { title: L; items: L[] }[];
@@ -432,7 +432,7 @@ export const projects: Project[] = [
     category: 'software',
     stack: ['Oracle APEX', 'Oracle Database 19c', 'PL/SQL', 'ORDS', 'jsPDF', 'QR codes', 'Python'],
     image: '/img/work/kangaroo-award-team.webp',
-    links: {},
+    links: { post: 'https://lnkd.in/p/dbW8ZRBH' },
     caseStudy: {
       problem: {
         en: 'The bank needed one secure system for every step of a cheque’s life — requesting, printing, stock, hand-over, cashing and checking whether a cheque is genuine — shared by branches, print centres, warehouses and management, in Arabic and English.',
@@ -899,6 +899,7 @@ export type Note = { date: string; title: L; excerpt: L; url: string };
 const li = (slug: string) => `https://www.linkedin.com/posts/alhasan-gamal-480473173_${slug}`;
 
 export const notes: Note[] = [
+  { date: '2026-11-29', url: 'https://lnkd.in/p/dbW8ZRBH', title: { en: 'Kangaroo Soft: cheque printing for Wahda Bank', ar: 'Kangaroo Soft: نظام طباعة الصكوك لمصرف الوحدة' }, excerpt: { en: 'Eight Oracle APEX apps that run the full cheque life cycle, from the branch request to QR verification, recognised by Etqan Tech.', ar: 'ثمانية تطبيقات Oracle APEX تدير دورة حياة الصك كاملة، من طلب الفرع حتى التحقق عبر QR، مع تكريم من إتقان تِك.' } },
   { date: '2026-04-28', url: li('%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%AF%D8%A8%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86-share-7454462454794764288-hB8a'), title: { en: 'Launching the Tadabbur Quran platform', ar: 'إطلاق منصة تدبّر القرآن' }, excerpt: { en: 'A web platform for reflecting on the Quran, built with React and deployed on Vercel.', ar: 'منصة ويب للتدبر في القرآن الكريم، مبنية بـ React ومنشورة على Vercel.' } },
   { date: '2026-02-05', url: li('powerbi-artificialintelligence-dataanalytics-ugcPost-7426278370717450240-X7rH'), title: { en: 'Power BI & AI in economic media', ar: 'Power BI والذكاء الاصطناعي في الإعلام الاقتصادي' }, excerpt: { en: 'Notes from training the executive programme at Crowne Plaza Muscat, 25–26 January 2026.', ar: 'خلاصة تجربتي في تدريب البرنامج التنفيذي بكراون بلازا مسقط، 25–26 يناير 2026.' } },
   { date: '2026-02-05', url: li('powerbi-womenempowerment-analytics-activity-7426141373529231360-yrSY'), title: { en: 'Training the ministry on the Women in Oman dashboard', ar: 'تدريب الوزارة على لوحة المرأة في عُمان' }, excerpt: { en: 'An intensive session for Ministry of Social Development staff on using the dashboard for policy.', ar: 'جلسة مكثفة لموظفي وزارة التنمية الاجتماعية حول استخدام اللوحة في صنع السياسات.' } },

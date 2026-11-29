@@ -63,6 +63,7 @@ const ui = {
   'work.live': { en: 'Open live', ar: 'فتح العرض المباشر' },
   'work.code': { en: 'Source code', ar: 'الكود المصدري' },
   'work.download': { en: 'Download workflow', ar: 'تنزيل سير العمل' },
+  'work.post': { en: 'Read the LinkedIn post', ar: 'اقرأ المنشور على LinkedIn' },
   'work.internal': { en: 'Internal system — not publicly available', ar: 'نظام داخلي — غير متاح للعامة' },
   'work.count': { en: 'projects', ar: 'مشروع' },
   'work.portfolio': { en: 'More dashboards on NovyPro', ar: 'المزيد من اللوحات على NovyPro' },
