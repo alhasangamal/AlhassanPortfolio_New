@@ -484,8 +484,9 @@ export const projects: Project[] = [
       },
     ],
     team: [
+      { name: { en: 'Haitham Foda', ar: 'هيثم فودة' }, role: { en: 'CEO & Founder, Etqan Tech', ar: 'الرئيس التنفيذي والمؤسس، إتقان تِك' } },
       { name: { en: 'Dr. Khaled Foda', ar: 'د. خالد فودة' }, role: { en: 'Project Manager', ar: 'مدير المشروع' } },
-      { name: { en: 'Eng. Amira', ar: 'م. أميرة' }, role: { en: 'Technical & Business Consultant', ar: 'استشارية تقنية وأعمال' } },
+      { name: { en: 'Eng. Amira Foda', ar: 'م. أميرة فودة' }, role: { en: 'Technical & Business Consultant', ar: 'استشارية تقنية وأعمال' } },
       { name: { en: 'Eng. Youssef Galal', ar: 'م. يوسف جلال' }, role: { en: 'Business Consultant', ar: 'استشاري أعمال' } },
     ],
     gallery: [

@@ -89,7 +89,7 @@ export default function ProjectDialog({ project, onClose }: { project: Project |
             {project.team && (
               <section className="mt-10 border-t hairline pt-8">
                 <h3 className="label text-accent">{t('work.team')}</h3>
-                <ul className="mt-4 grid gap-3 sm:grid-cols-3">
+                <ul className="mt-4 grid gap-3 sm:grid-cols-2">
                   {project.team.map((m) => (
                     <li key={m.name.en} className="rounded-2xl bg-paper2 px-4 py-3">
                       <p className="font-bold">{pick(m.name)}</p>
