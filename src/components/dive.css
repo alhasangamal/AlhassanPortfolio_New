@@ -18,13 +18,13 @@
   isolation: isolate;
   color: var(--dink);
   background: linear-gradient(180deg, #ffffff 0%, #eef4ff 38%, #b9d3fa 78%, #6c9ef0 100%);
-  font-family: 'Inter Tight', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  font-family: 'Inter', 'IBM Plex Sans Arabic', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   perspective: 1800px;
   perspective-origin: 50% 45%;
   touch-action: pan-x pinch-zoom;
 }
-:root[lang='ar'] .dive { font-family: 'IBM Plex Sans Arabic', 'Inter Tight', system-ui, sans-serif; }
+:root[lang='ar'] .dive { font-family: 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif; }
 
 /* Case gradient cross-fades in when the dive starts */
 .dive::before {
@@ -70,7 +70,7 @@
   background: radial-gradient(closest-side, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0));
 }
 .dv-wm { position: absolute; left: 0; top: 24px; width: 1440px; height: 260px; overflow: visible; z-index: 3; }
-.dv-wm text { font-family: 'Inter Tight', sans-serif; font-weight: 900; font-size: 268px; letter-spacing: -6px; }
+.dv-wm text { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 268px; letter-spacing: -6px; }
 .dv-cut {
   position: absolute;
   z-index: 4;
@@ -85,19 +85,20 @@
 .dv-script {
   position: absolute;
   z-index: 6;
-  top: 168px;
-  left: 90px;
-  font-family: 'Caveat Brush', cursive;
-  font-size: 82px;
+  top: 176px;
+  left: 56px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 52px;
   line-height: 1;
-  letter-spacing: -0.5px;
+  letter-spacing: -2px;
   white-space: nowrap;
   color: #0b1f44;
   text-shadow: 0 2px 0 rgba(255, 255, 255, 0.9), 0 4px 18px rgba(255, 255, 255, 0.7);
   pointer-events: none;
 }
-.dv-script > span { display: inline-block; transform: rotate(-8deg); transform-origin: 0 50%; }
-.dv-script.ar { font-family: 'Aref Ruqaa', 'IBM Plex Sans Arabic', serif; font-weight: 700; font-size: 70px; }
+.dv-script > span { display: inline-block; padding: 6px 22px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.85); box-shadow: 0 12px 30px rgba(29, 78, 216, 0.16); transform-origin: 0 50%; }
+.dv-script.ar { font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 40px; letter-spacing: 0; }
 
 /* ---------- lanyard badge ---------- */
 .dv-badge {
@@ -181,7 +182,7 @@
   background: #fbfcfb;
   color: #141615;
   border-radius: 6px;
-  font-family: 'Inter Tight', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   direction: ltr;
   text-align: left;
   overflow: hidden;
@@ -454,12 +455,11 @@
 .dv-ticket .hole:nth-child(4) { right: calc(var(--n) * 16px); bottom: calc(var(--n) * 16px); }
 .dv-ticket h2 {
   margin: 0;
-  font-family: 'Anton', 'IBM Plex Sans Arabic', sans-serif;
-  font-weight: 400;
+  font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 800;
   font-size: calc(var(--n) * 46px);
   line-height: 1;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
+  letter-spacing: -0.035em;
   white-space: nowrap;
   overflow: hidden;
 }
@@ -583,10 +583,10 @@
   .is-case .dv-tag.t3, .is-case .dv-tag.t4, .is-case .dv-tag.tl { visibility: hidden; }
 
   .dv-mwm { position: absolute; left: 3vw; width: 94vw; top: 100px; height: auto; overflow: visible; z-index: -1; }
-  .dv-mwm text { font-family: 'Inter Tight', sans-serif; font-weight: 900; font-size: 268px; letter-spacing: -6px; }
-  .dv-mscript { position: absolute; left: 5vw; top: calc(100px + 15vw); font-family: 'Caveat Brush', cursive; font-size: 13vw; line-height: 1; white-space: nowrap; color: #0b1f44; text-shadow: 0 2px 0 rgba(255, 255, 255, 0.9), 0 4px 14px rgba(255, 255, 255, 0.7); pointer-events: none; z-index: -1; }
+  .dv-mwm text { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 268px; letter-spacing: -6px; }
+  .dv-mscript { position: absolute; left: 5vw; top: calc(100px + 15vw); font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; letter-spacing: -0.04em; font-size: 9vw; line-height: 1; white-space: nowrap; color: #0b1f44; text-shadow: 0 2px 0 rgba(255, 255, 255, 0.9), 0 4px 14px rgba(255, 255, 255, 0.7); pointer-events: none; z-index: -1; }
   .dv-mscript > span { display: inline-block; transform: rotate(-7deg); transform-origin: 0 50%; }
-  .dv-mscript.ar { font-family: 'Aref Ruqaa', serif; font-weight: 700; font-size: 11vw; }
+  .dv-mscript.ar { font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; letter-spacing: 0; font-size: 8vw; }
   .dv-mbadge { position: absolute; right: 1vw; top: 70px; width: 24vw; height: calc(24vw * 790 / 300); overflow: visible; z-index: -1; pointer-events: none; }
   .dv-mbadge { transform-origin: 50% 0; }
   .dv-mbadge .dv-badge { position: absolute; left: 0; top: -30px; transform-origin: 150px 0; scale: var(--mbs, 0.3); translate: calc(12vw - 150px) 0; }

@@ -95,7 +95,7 @@ export default function Overview() {
         {/* Career timeline: the line draws itself, then each employer pops in at its start year. */}
         <div className="mt-20 sm:mt-24" data-reveal>
           <p className="mb-7">
-            <span className="hand text-3xl text-ink sm:text-4xl">
+            <span className="hand text-2xl sm:text-3xl">
               {lang === 'ar' ? 'المسار المهني' : 'career path'} · {person.careerStartYear} → {lang === 'ar' ? 'اليوم' : 'today'}
             </span>
           </p>

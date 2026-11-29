@@ -37,7 +37,7 @@ export default function Footer() {
           textLength="1420"
           lengthAdjust="spacingAndGlyphs"
           fill="url(#ftwm)"
-          style={{ fontFamily: "'Inter Tight', sans-serif", fontWeight: 900, fontSize: 268, letterSpacing: -6 }}
+          style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: 800, fontSize: 268, letterSpacing: -6 }}
         >
           ALHASSAN
         </text>

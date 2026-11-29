@@ -69,7 +69,7 @@ export default function Nav() {
       >
         <div className="wrap flex h-16 items-center justify-between gap-6">
           <a href="#top" className="group flex items-center gap-2.5" aria-label={name}>
-            <LogoMark size={34} className="drop-shadow-[0_3px_0_rgba(0,0,0,0.18)] transition-transform duration-300 group-hover:-rotate-3" />
+            <LogoMark size={34} className="drop-shadow-[0_3px_0_rgba(0,0,0,0.18)] transition-transform duration-300 group-hover:scale-105" />
             <span className="hidden text-sm font-extrabold uppercase tracking-[-0.01em] sm:inline">{name}</span>
           </a>
 

@@ -62,7 +62,7 @@ export default function Teaching() {
       {/* Photos as pinned prints */}
       <div className="mt-24" data-reveal>
         <div className="mb-6 flex items-center justify-between gap-4">
-          <p className="hand -rotate-2 text-3xl text-ink sm:text-4xl">
+          <p className="hand text-2xl sm:text-3xl">
             {gallery.length} {t('teach.photos')}
           </p>
           <div className="flex gap-3">

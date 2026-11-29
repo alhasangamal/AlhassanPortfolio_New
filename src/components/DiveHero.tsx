@@ -15,7 +15,7 @@ const T = {
   lang: { en: 'العربية', ar: 'English' },
   hint: { en: 'scroll to dive into my work', ar: 'مرّر لتغوص في أعمالي' },
   skip: { en: 'or skip to the full profile ↓', ar: 'أو انتقل إلى الملف الكامل ↓' },
-  script: { en: 'data-science', ar: 'علم البيانات' },
+  script: { en: 'Data Science & AI', ar: 'علم البيانات والذكاء الاصطناعي' },
   prev1: { en: 'previous', ar: 'الحالة' },
   prev2: { en: 'case', ar: 'السابقة' },
   next1: { en: 'next', ar: 'الحالة' },

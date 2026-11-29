@@ -52,7 +52,7 @@ export default function About() {
       </div>
 
       <div className="mt-24" data-reveal>
-        <h3 className="hand mb-8 inline-block -rotate-2 text-4xl text-ink">{t('about.how')}</h3>
+        <h3 className="hand mb-8 text-2xl sm:text-3xl">{t('about.how')}</h3>
         <ol className="grid gap-6 sm:grid-cols-3">
           {principles.map((p, i) => (
             <li key={p.t} className="hang drop-in" style={{ '--d': `${i * 110}ms`, rotate: `${[-1, 0.7, -0.5][i]}deg` } as CSSProperties}>

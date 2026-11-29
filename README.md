@@ -102,7 +102,7 @@ docs/hero-brief.md          design brief for the intro
 
 ## Stack
 
-React 18 · TypeScript · Vite 5 · Tailwind CSS 3 · lucide-react · Anthropic SDK (optional live mode) · FormSubmit. Fonts: Inter Tight, Anton, Caveat Brush, IBM Plex Sans Arabic, Aref Ruqaa.
+React 18 · TypeScript · Vite 5 · Tailwind CSS 3 · lucide-react · Anthropic SDK (optional live mode) · FormSubmit. Fonts: Plus Jakarta Sans (headings), Inter (body), IBM Plex Sans Arabic.
 
 ## Contact
 

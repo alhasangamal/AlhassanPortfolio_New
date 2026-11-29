@@ -72,7 +72,7 @@ export default function Contact() {
     <Section id="contact" num="07" kicker={t('contact.kicker')} title={t('contact.title')} aside={<p>{t('contact.lead')}</p>}>
       <div className="grid items-start gap-14 lg:grid-cols-12">
         <div className="lg:col-span-4" data-reveal>
-          <p className="hand mb-5 -rotate-2 text-3xl text-ink">{t('contact.direct')}</p>
+          <p className="hand mb-5 text-2xl">{t('contact.direct')}</p>
           <div className="mb-8 flex items-center gap-2">
             <a href={`mailto:${contact.email}`} className="whitespace-nowrap text-lg font-extrabold leading-tight text-ink hover:text-accent sm:text-xl" dir="ltr">
               {contact.email}

@@ -5,7 +5,7 @@
 /* ============================================================
    Design system — follows the "Laptop Dive" brief (docs/hero-brief.md):
    deep-green stage, white wordmark type, paper tickets with punched holes,
-   white tags with a hard ledge shadow, Anton titles, Caveat handwriting.
+   white pills, rounded cards, Plus Jakarta Sans headings over Inter body text.
    Colour tokens are RGB triplets so Tailwind can add alpha.
    ============================================================ */
 :root {
@@ -25,11 +25,11 @@
   --r: 22px;              /* card radius */
   --top: #ffffff;         /* page gradient start */
 
-  --font-display: 'Inter Tight', 'IBM Plex Sans Arabic', system-ui, sans-serif;
-  --font-sans: 'Inter Tight', 'IBM Plex Sans Arabic', system-ui, sans-serif;
-  --font-mono: 'Inter Tight', 'IBM Plex Sans Arabic', system-ui, sans-serif;
-  --font-ticket: 'Anton', 'IBM Plex Sans Arabic', Impact, sans-serif;
-  --font-hand: 'Caveat Brush', 'Aref Ruqaa', cursive;
+  --font-display: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-sans: 'Inter', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-mono: 'Inter', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-ticket: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-hand: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
   color-scheme: light;
 }
 
@@ -50,11 +50,11 @@
 }
 
 :root[lang='ar'] {
-  --font-display: 'IBM Plex Sans Arabic', 'Inter Tight', system-ui, sans-serif;
-  --font-sans: 'IBM Plex Sans Arabic', 'Inter Tight', system-ui, sans-serif;
-  --font-mono: 'IBM Plex Sans Arabic', 'Inter Tight', system-ui, sans-serif;
-  --font-ticket: 'IBM Plex Sans Arabic', 'Anton', sans-serif;
-  --font-hand: 'Aref Ruqaa', 'Caveat Brush', serif;
+  --font-display: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-sans: 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif;
+  --font-ticket: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+  --font-hand: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', sans-serif;
 }
 
 @layer base {
@@ -99,9 +99,9 @@
   /* Huge white type that melts into the green at its feet, like the hero wordmark */
   .wm-type {
     font-family: var(--font-display);
-    font-weight: 900;
+    font-weight: 800;
     letter-spacing: -0.045em;
-    line-height: 0.82;
+    line-height: 0.9;
     text-transform: uppercase;
     background: linear-gradient(180deg, rgb(var(--ink)) 0%, rgb(var(--accent) / 0.9) 55%, rgb(var(--accent) / 0.32) 100%);
     -webkit-background-clip: text;
@@ -110,10 +110,10 @@
   }
   :root[lang='ar'] .wm-type { letter-spacing: 0; line-height: 1.05; text-transform: none; }
 
-  .hand { font-family: var(--font-hand); line-height: 1; letter-spacing: -0.5px; color: rgb(var(--accent)); }
-  :root[lang='ar'] .hand { font-weight: 700; }
-  .anton { font-family: var(--font-ticket); font-weight: 400; text-transform: uppercase; letter-spacing: -0.01em; line-height: 1; }
-  :root[lang='ar'] .anton { font-weight: 700; text-transform: none; line-height: 1.25; }
+  .hand { font-family: var(--font-hand); font-weight: 600; line-height: 1.2; letter-spacing: -0.025em; color: rgb(var(--accent)); }
+  :root[lang='ar'] .hand { font-weight: 600; letter-spacing: 0; line-height: 1.5; }
+  .anton { font-family: var(--font-ticket); font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; }
+  :root[lang='ar'] .anton { font-weight: 700; letter-spacing: 0; line-height: 1.3; }
 
   /* White tag with a hard ledge + soft drop */
   .tag {
@@ -427,3 +427,11 @@
   --accent-ink: 11 31 68;
   color: #fff;
 }
+
+/* Tidy, professional layout: no tilted tags, cards or swinging badges outside the intro. */
+#main > section:not(#top) :is([style*='rotate'], [class*='rotate-'], .sway):not([class*='rotate-45']),
+#main > section:not(#top) .drop-in {
+  rotate: none !important;
+  --tw-rotate: 0deg !important;
+}
+#main > section:not(#top) .sway { animation: none !important; }
