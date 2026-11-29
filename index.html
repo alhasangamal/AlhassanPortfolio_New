@@ -27,8 +27,8 @@
       // Apply saved theme/language before first paint to avoid a flash.
       (function () {
         try {
-          var t = localStorage.getItem('theme');
-          if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          // The white-to-blue light theme is the default; dark only when the visitor picks it.
+          var t = localStorage.getItem('theme-choice') === 'dark' ? 'dark' : 'light';
           document.documentElement.setAttribute('data-theme', t);
           var l = localStorage.getItem('lang');
           if (l === 'ar') { document.documentElement.lang = 'ar'; document.documentElement.dir = 'rtl'; }

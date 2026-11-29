@@ -9,13 +9,21 @@ export function useTheme() {
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    try {
-      localStorage.setItem('theme', theme);
-    } catch {
-      /* ignore */
-    }
   }, [theme]);
 
-  const toggle = useCallback(() => setTheme((t) => (t === 'dark' ? 'light' : 'dark')), []);
+  // Only an explicit choice is remembered, so the light theme stays the default for everyone else.
+  const toggle = useCallback(
+    () =>
+      setTheme((t) => {
+        const next = t === 'dark' ? 'light' : 'dark';
+        try {
+          localStorage.setItem('theme-choice', next);
+        } catch {
+          /* ignore */
+        }
+        return next;
+      }),
+    [],
+  );
   return { theme, toggle };
 }

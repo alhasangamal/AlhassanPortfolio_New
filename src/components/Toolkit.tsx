@@ -19,7 +19,7 @@ export default function Toolkit() {
             style={{ '--d': `${(gi % 3) * 110}ms`, rotate: `${TILT[gi]}deg` } as CSSProperties}
           >
             <div className="ticket h-full">
-              <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#667a9e]">{String(gi + 1).padStart(2, '0')}</p>
+              <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#46587c]">{String(gi + 1).padStart(2, '0')}</p>
               <h3 className="anton mt-1 text-[1.9rem]">{pick(g.group)}</h3>
               <ul className="stagger mt-4 flex flex-wrap gap-2 border-t-[1.5px] border-dotted border-[#2a2a2a] pt-4">
                 {g.items.map((s, i) => {
@@ -52,7 +52,7 @@ export default function Toolkit() {
                 <li key={c.name.en} style={{ '--i': i * 2 } as CSSProperties} className="dotrow !items-center !py-2.5 !text-[13px] !normal-case !tracking-normal">
                   <span>
                     <span className="block font-bold">{pick(c.name)}</span>
-                    <span className="block text-xs font-medium text-[#667a9e]">{pick(c.issuer)}</span>
+                    <span className="block text-xs font-medium text-[#46587c]">{pick(c.issuer)}</span>
                   </span>
                   <span className="anton text-xl">{c.year}</span>
                 </li>
@@ -68,7 +68,7 @@ export default function Toolkit() {
                 <li key={e.title.en} style={{ '--i': i * 2 + 2 } as CSSProperties} className="dotrow !items-center !py-2.5 !text-[13px] !normal-case !tracking-normal">
                   <span>
                     <span className="block font-bold">{pick(e.title)}</span>
-                    <span className="block text-xs font-medium text-[#667a9e]">{pick(e.school)}</span>
+                    <span className="block text-xs font-medium text-[#46587c]">{pick(e.school)}</span>
                   </span>
                   <span className="anton text-xl">{e.year}</span>
                 </li>

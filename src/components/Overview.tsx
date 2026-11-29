@@ -136,7 +136,7 @@ export default function Overview() {
                   <span className="anton block text-[3.4rem] sm:text-7xl">
                     <CountUp to={f.n} suffix={f.suffix} duration={1400 + i * 200} />
                   </span>
-                  <span className="mt-2 block border-t-[1.5px] border-dotted border-[#2a2a2a] pt-2 text-xs font-bold uppercase tracking-wide text-[#3a4f75]">
+                  <span className="mt-2 block border-t-[1.5px] border-dotted border-[#2a2a2a] pt-2 text-xs font-bold uppercase tracking-wide text-[#1e2e52]">
                     {f.label}
                   </span>
                 </dd>

@@ -59,7 +59,7 @@ export default function About() {
               <div className="ticket h-full">
                 <span className="anton block text-6xl text-[rgb(29_78_216)]">{String(i + 1).padStart(2, '0')}</span>
                 <p className="mt-4 text-xl font-extrabold leading-tight">{p.t}</p>
-                <p className="mt-2 border-t-[1.5px] border-dotted border-[#2a2a2a] pt-3 text-[15px] leading-relaxed text-[#3a4f75]">{p.d}</p>
+                <p className="mt-2 border-t-[1.5px] border-dotted border-[#2a2a2a] pt-3 text-[15px] leading-relaxed text-[#1e2e52]">{p.d}</p>
               </div>
             </li>
           ))}

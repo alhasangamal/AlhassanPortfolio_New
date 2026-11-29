@@ -388,7 +388,13 @@
   text-transform: uppercase;
   font-weight: 600;
   white-space: nowrap;
-  opacity: 0.85;
+  padding: calc(var(--n) * 10px) calc(var(--n) * 18px) calc(var(--n) * 8px);
+  border-radius: calc(var(--n) * 22px);
+  background: rgba(255, 255, 255, 0.82);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 calc(var(--n) * 8px) calc(var(--n) * 22px) rgba(11, 31, 68, 0.14);
+  z-index: 2;
 }
 :root[lang='ar'] .dv-hint { letter-spacing: 0; font-size: calc(var(--n) * 13.5px); }
 .dv-hint .line { position: relative; width: 1.5px; height: calc(var(--n) * 22px); overflow: hidden; background: rgba(11, 31, 68, 0.2); }

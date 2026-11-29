@@ -76,7 +76,7 @@ export default function Work() {
             <div className={`lg:col-span-4 ${i % 2 ? 'lg:order-1 lg:col-start-1' : ''}`}>
               <div className="hang drop-in max-w-sm" style={{ '--d': '250ms', rotate: `${i % 2 ? 0.8 : -0.8}deg` } as CSSProperties}>
                 <div className="ticket">
-                  <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#667a9e]">
+                  <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#46587c]">
                     W/{String(i + 1).padStart(2, '0')}
                   </p>
                   <h3 className="anton mt-2 text-[2.3rem] sm:text-[2.6rem]">{pick(p.title)}</h3>
@@ -147,13 +147,13 @@ export default function Work() {
                     <img src={p.image} alt="" loading="lazy" className="aspect-[16/9] w-full object-cover object-top transition-transform duration-700 hover:scale-105" />
                   </button>
                 )}
-                <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#667a9e]">{pick(categories[p.category])}</p>
+                <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#46587c]">{pick(categories[p.category])}</p>
                 <h4 className="mt-1">
                   <button type="button" onClick={() => setSelected(p)} className="anton text-start text-[1.6rem] transition-colors hover:text-[rgb(29_78_216)]">
                     {pick(p.title)}
                   </button>
                 </h4>
-                <p className="mt-2 text-sm leading-relaxed text-[#3a4f75]">{pick(p.summary)}</p>
+                <p className="mt-2 text-sm leading-relaxed text-[#1e2e52]">{pick(p.summary)}</p>
                 <div className="mt-auto pt-4">
                   <div className="dotrow"><span>{L('Stack', 'التقنيات')}</span><span>{p.stack.slice(0, 3).join(' · ')}</span></div>
                   <div className="mt-3 [&_a]:!text-[var(--tink)]">

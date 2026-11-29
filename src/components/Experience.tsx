@@ -51,7 +51,7 @@ export default function Experience() {
                       <span className={`tag tag-sm !shadow-none ${current ? '!bg-[rgb(29_78_216)] !text-white' : '!bg-[#eef4ff]'}`}>
                         {job.start} — {job.end ?? t('exp.present')}
                       </span>
-                      <span className="text-xs font-bold uppercase tracking-[0.12em] text-[#667a9e]">{pick(job.sector)}</span>
+                      <span className="text-xs font-bold uppercase tracking-[0.12em] text-[#46587c]">{pick(job.sector)}</span>
                     </span>
                     <span className="anton mt-3 block text-[2.1rem] transition-colors group-hover:text-[rgb(29_78_216)] sm:text-5xl">
                       {pick(job.company).replace(/\s*\(.*\)$/, '')}
@@ -81,7 +81,7 @@ export default function Experience() {
                       </p>
                       <ul className="mt-4 grid gap-x-10 gap-y-3 md:grid-cols-2">
                         {job.highlights.map((h, i) => (
-                          <li key={i} className="flex gap-3 text-[15px] leading-relaxed text-[#3a4f75]">
+                          <li key={i} className="flex gap-3 text-[15px] leading-relaxed text-[#1e2e52]">
                             <span aria-hidden className="mt-[0.15em] font-bold text-[rgb(29_78_216)]">—</span>
                             <span>{pick(h)}</span>
                           </li>

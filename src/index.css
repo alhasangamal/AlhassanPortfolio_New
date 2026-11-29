@@ -12,9 +12,9 @@
   --paper: 247 250 255;   /* page   #f7faff */
   --paper-2: 220 234 254; /* raised #dceafe */
   --ink: 11 31 68;        /* navy   #0b1f44 */
-  --ink-2: 58 79 117;
-  --muted: 102 122 158;
-  --rule: 201 216 240;
+  --ink-2: 30 46 82;      /* #1e2e52 */
+  --muted: 70 88 124;     /* #46587c */
+  --rule: 190 207 235;
   --accent: 37 99 235;    /* blue   #2563eb */
   --accent-ink: 255 255 255;
   --sage: 219 234 254;
@@ -23,6 +23,7 @@
   --mint: #dbeafe;        /* pale blue highlight */
   --tink: #0b1f44;
   --r: 22px;              /* card radius */
+  --top: #ffffff;         /* page gradient start */
 
   --font-display: 'Inter Tight', 'IBM Plex Sans Arabic', system-ui, sans-serif;
   --font-sans: 'Inter Tight', 'IBM Plex Sans Arabic', system-ui, sans-serif;
@@ -43,7 +44,8 @@
   --accent: 96 165 250;
   --accent-ink: 8 18 40;
   --green-900: #050d1f;
-  --green-800: #3b82f6;
+  --green-800: #2563eb;
+  --top: rgb(var(--paper));
   color-scheme: dark;
 }
 
@@ -68,17 +70,18 @@
   body {
     @apply text-ink font-sans antialiased;
     background: rgb(var(--paper));
-    background-image: linear-gradient(180deg, #ffffff 0%, rgb(var(--paper)) 30%, rgb(var(--paper-2)) 100%);
+    background-image: linear-gradient(180deg, var(--top) 0%, rgb(var(--paper)) 30%, rgb(var(--paper-2)) 100%);
     background-attachment: fixed;
     font-size: 16px;
-    line-height: 1.6;
+    line-height: 1.65;
+    font-weight: 450;
     text-rendering: optimizeLegibility;
   }
   main {
     background:
       radial-gradient(1100px 650px at 85% 0%, rgb(var(--accent) / 0.10), transparent 60%),
       radial-gradient(900px 600px at 0% 55%, rgb(var(--accent) / 0.08), transparent 60%),
-      linear-gradient(180deg, #ffffff 0%, rgb(var(--paper)) 25%, rgb(var(--paper-2)) 100%);
+      linear-gradient(180deg, var(--top) 0%, rgb(var(--paper)) 25%, rgb(var(--paper-2)) 100%);
   }
   ::selection { background: rgb(var(--accent) / 0.35); }
   :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 3px; border-radius: 10px; }
@@ -100,7 +103,7 @@
     letter-spacing: -0.045em;
     line-height: 0.82;
     text-transform: uppercase;
-    background: linear-gradient(180deg, rgb(var(--ink)) 0%, rgb(var(--accent) / 0.85) 55%, rgb(var(--accent) / 0.12) 100%);
+    background: linear-gradient(180deg, rgb(var(--ink)) 0%, rgb(var(--accent) / 0.9) 55%, rgb(var(--accent) / 0.32) 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -142,8 +145,8 @@
   /* Paper ticket with four real punched holes (masked, so the green shows through) */
   .ticket {
     --ink: 11 31 68;
-    --ink-2: 58 79 117;
-    --muted: 102 122 158;
+    --ink-2: 30 46 82;
+    --muted: 70 88 124;
     --rule: 51 70 107;
     --accent: 29 78 216;
     --accent-ink: 255 255 255;
@@ -190,7 +193,8 @@
     letter-spacing: 0.02em;
     text-transform: uppercase;
   }
-  .dotrow > :last-child { font-weight: 600; text-align: end; }
+  .dotrow > :first-child { flex-shrink: 0; }
+  .dotrow > :last-child { font-weight: 600; text-align: end; min-width: 0; overflow-wrap: anywhere; }
   :root[lang='ar'] .dotrow { text-transform: none; letter-spacing: 0; font-size: 0.8rem; }
 
   /* Round prev/next style button */
@@ -294,8 +298,8 @@
   }
   .lanyard-card {
     --ink: 11 31 68;
-    --ink-2: 58 79 117;
-    --muted: 102 122 158;
+    --ink-2: 30 46 82;
+    --muted: 70 88 124;
     --accent: 29 78 216;
     background: #fff;
     color: #0b1f44;
@@ -401,8 +405,8 @@
 /* White sheet with the ticket's dark-on-paper tokens (no punched holes) — used by dialogs */
 .paper-sheet {
   --ink: 11 31 68;
-  --ink-2: 58 79 117;
-  --muted: 102 122 158;
+  --ink-2: 30 46 82;
+  --muted: 70 88 124;
   --rule: 214 226 245;
   --accent: 29 78 216;
   --accent-ink: 255 255 255;

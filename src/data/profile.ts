@@ -11,16 +11,16 @@ export const person = {
   name: { en: 'Alhassan Gamal', ar: 'الحسن جمال' } as L,
   role: { en: 'Data Scientist & Analytics Lead', ar: 'عالم بيانات وقائد تحليلات' } as L,
   headline: {
-    en: 'I turn messy operational data into dashboards, models and automations that people actually use to decide.',
-    ar: 'أحوّل البيانات التشغيلية المتشعبة إلى لوحات معلومات ونماذج وأتمتة يعتمد عليها الناس فعلاً في اتخاذ القرار.',
+    en: 'I turn raw data into decisions — dashboards teams open every morning, models they can trust, and automations that run while they sleep.',
+    ar: 'أحوّل البيانات الخام إلى قرارات: لوحات يفتحها الفريق كل صباح، ونماذج يمكن الوثوق بها، وأتمتة تعمل بينما الجميع نائمون.',
   } as L,
   summary: {
     en: 'Computer Science graduate with an advanced diploma in AI & Machine Learning from the Information Technology Institute (ITI). I have worked across oil & gas, national statistics, microfinance, retail and enterprise software — and I teach data and AI to professionals and juniors on the side.',
     ar: 'خريج علوم الحاسوب وحاصل على دبلوم متقدم في الذكاء الاصطناعي وتعلم الآلة من معهد تكنولوجيا المعلومات (ITI). عملت في قطاعات النفط والغاز، والإحصاء الوطني، والتمويل الأصغر، والتجزئة، والبرمجيات المؤسسية، وأدرّب المهنيين والناشئين على البيانات والذكاء الاصطناعي.',
   } as L,
   approach: {
-    en: 'My work usually starts with a question someone is stuck on and ends with something they can open every morning: a Power BI report, a pipeline that refreshes on its own, or a model with a clear explanation of when to trust it.',
-    ar: 'يبدأ عملي عادةً بسؤال عالق لدى أحدهم، وينتهي بشيء يفتحه كل صباح: تقرير Power BI، أو خط بيانات يتحدّث تلقائياً، أو نموذج مع شرح واضح لمتى يمكن الوثوق به.',
+    en: 'Every project starts with a question someone is stuck on — and ends with something they open every morning: a Power BI report, a pipeline that refreshes itself, or a model that explains when to trust it.',
+    ar: 'كل مشروع يبدأ بسؤال عالق لدى أحدهم، وينتهي بشيء يفتحه كل صباح: تقرير Power BI، أو خط بيانات يحدّث نفسه، أو نموذج يشرح متى يمكن الوثوق به.',
   } as L,
   location: { en: 'Muscat, Oman', ar: 'مسقط، سلطنة عُمان' } as L,
   origin: { en: 'Cairo, Egypt', ar: 'القاهرة، مصر' } as L,

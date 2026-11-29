@@ -31,9 +31,9 @@ export default function Notes() {
                 </time>
                 <span className="min-w-0 flex-1">
                   <span className="block text-lg font-extrabold leading-snug transition-colors group-hover:text-[var(--green-800)]">{pick(n.title)}</span>
-                  <span className="mt-1 block text-sm leading-relaxed text-[#3a4f75]">{pick(n.excerpt)}</span>
+                  <span className="mt-1 block text-sm leading-relaxed text-[#1e2e52]">{pick(n.excerpt)}</span>
                 </span>
-                <ArrowUpRight size={18} aria-hidden className="shrink-0 text-[#667a9e] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[var(--green-800)] rtl:-scale-x-100" />
+                <ArrowUpRight size={18} aria-hidden className="shrink-0 text-[#46587c] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[var(--green-800)] rtl:-scale-x-100" />
               </a>
             </li>
           );
