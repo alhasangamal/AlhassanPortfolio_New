@@ -43,7 +43,7 @@ const ui = {
   'about.p3.d': { en: 'Clear docs and hands-on training, so the team owns it the moment I leave the room.', ar: 'توثيق واضح وتدريب عملي، ليمتلك الفريق العمل لحظة مغادرتي القاعة.' },
 
   'exp.kicker': { en: 'Experience', ar: 'الخبرة' },
-  'exp.title': { en: 'From oil fields to national statistics', ar: 'من حقول النفط إلى الإحصاء الوطني' },
+  'exp.title': { en: 'From national statistics to oil fields', ar: 'من الإحصاء الوطني إلى حقول النفط' },
   'exp.present': { en: 'Present', ar: 'حتى الآن' },
   'exp.more': { en: 'Show details', ar: 'عرض التفاصيل' },
   'exp.less': { en: 'Hide details', ar: 'إخفاء التفاصيل' },
