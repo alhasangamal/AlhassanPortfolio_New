@@ -51,7 +51,7 @@ export default function BackToTop() {
       title={label}
       tabIndex={show ? 0 : -1}
       aria-hidden={!show}
-      className={`group fixed bottom-[4.75rem] end-4 z-40 grid h-12 w-12 place-items-center rounded-full bg-white text-[rgb(29_78_216)] shadow-[0_12px_30px_-10px_rgba(29,78,216,0.55)] ring-1 ring-[rgb(29_78_216/0.12)] transition-[opacity,translate,background-color,color] duration-300 hover:bg-[rgb(29_78_216)] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(29_78_216)] sm:bottom-[5.25rem] sm:end-5 ${
+      className={`group fixed bottom-4 start-4 z-40 grid h-11 w-11 sm:start-auto sm:h-12 sm:w-12 place-items-center rounded-full bg-white text-[rgb(29_78_216)] shadow-[0_12px_30px_-10px_rgba(29,78,216,0.55)] ring-1 ring-[rgb(29_78_216/0.12)] transition-[opacity,translate,background-color,color] duration-300 hover:bg-[rgb(29_78_216)] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(29_78_216)] sm:bottom-[5.25rem] sm:end-5 ${
         show ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-3 opacity-0'
       }`}
     >

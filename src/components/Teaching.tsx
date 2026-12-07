@@ -43,15 +43,15 @@ export default function Teaching() {
               <div className="lanyard-sleeve">
                 <article className="lanyard-card">
                   <div className="flex items-start justify-between gap-3">
-                    <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#46587c]">{L('Trainer card', 'بطاقة مدرّب')}</p>
-                    <span className="text-[10px] font-bold">{tr.period.slice(-4)}</span>
+                    <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#46587c]">{L('Trainer card', 'بطاقة مدرّب')}</p>
+                    <span className="text-[11px] font-bold">{tr.period.slice(-4)}</span>
                   </div>
                   <h3 className="mt-2 text-[1.35rem] font-extrabold leading-[1.05] tracking-tight">{pick(tr.org)}</h3>
                   <p className="mt-2 border-t border-[#222] pt-1.5 text-[11px] font-bold uppercase tracking-wide">{pick(tr.role)}</p>
                   <p className="mt-3 text-[13.5px] leading-relaxed text-[#1e2e52]">{pick(tr.summary)}</p>
                   <div className="mt-3">
-                    <div className="dotrow !text-[10.5px]"><span>{L('Period', 'الفترة')}</span><span>{tr.period}</span></div>
-                    <div className="dotrow !text-[10.5px]"><span>{L('Place', 'المكان')}</span><span>{pick(tr.location)}</span></div>
+                    <div className="dotrow !text-[11.5px]"><span>{L('Period', 'الفترة')}</span><span>{tr.period}</span></div>
+                    <div className="dotrow !text-[11.5px]"><span>{L('Place', 'المكان')}</span><span>{pick(tr.location)}</span></div>
                   </div>
                   <button
                     type="button"

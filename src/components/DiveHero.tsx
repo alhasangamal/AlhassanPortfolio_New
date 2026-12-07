@@ -133,9 +133,9 @@ const Wordmark = ({ id, className, viewH = 260, y = 230, svgRef }: { id: string;
   <svg ref={svgRef} className={className} direction="ltr" style={{ direction: 'ltr' }} viewBox={`0 0 1440 ${viewH}`} preserveAspectRatio="none" aria-hidden>
     <defs>
       <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stopColor="#1e40af" stopOpacity="1" />
-        <stop offset=".5" stopColor="#3b82f6" stopOpacity=".85" />
-        <stop offset="1" stopColor="#93c5fd" stopOpacity=".15" />
+        <stop offset="0" style={{ stopColor: 'var(--wm1)', stopOpacity: 1 }} />
+        <stop offset=".5" style={{ stopColor: 'var(--wm2)', stopOpacity: 0.85 }} />
+        <stop offset="1" style={{ stopColor: 'var(--wm3)', stopOpacity: 0.15 }} />
       </linearGradient>
     </defs>
     <text x="14" y={y} textLength="1412" lengthAdjust="spacingAndGlyphs" fill={`url(#${id})`}>

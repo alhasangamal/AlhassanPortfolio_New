@@ -138,6 +138,15 @@ export default function Overview() {
               ))}
             </ol>
           </div>
+          {/* On phones the labels don't fit on the line, so they get a list of their own */}
+          <ol className="mt-2 grid grid-cols-2 gap-x-6 gap-y-3 sm:hidden">
+            {milestones.map((m) => (
+              <li key={m.year} className="text-sm leading-snug">
+                <span className={`block font-extrabold tabular-nums ${m.current ? 'text-accent' : 'text-ink'}`}>{m.year}</span>
+                <span className="text-ink2">{m.names.join(' · ')}</span>
+              </li>
+            ))}
+          </ol>
         </div>
 
         <dl className="mt-14 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4" data-reveal>

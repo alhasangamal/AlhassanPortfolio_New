@@ -524,7 +524,7 @@ export const projects: Project[] = [
     context: { en: 'NCSI, Oman', ar: 'المركز الوطني للإحصاء، عُمان' },
     category: 'bi',
     stack: ['Power BI', 'DAX', 'Data modelling', 'Arabic/English UI'],
-    image: '/img/work/women-oman-dashboard.jpg',
+    image: '/img/work/women-oman-dashboard.webp',
     links: {
       live: 'https://app.powerbi.com/view?r=eyJrIjoiMDM0MzJmYWItMjEwZS00YmVhLTk3MGMtMTUzZWM1MmQ2ODczIiwidCI6ImUxNjhmYTA0LTVkNGUtNDI4MS1iZGM0LTBjYzM0NjQ0NDVlYSIsImMiOjl9',
     },
@@ -554,7 +554,7 @@ export const projects: Project[] = [
     },
     category: 'data-eng',
     stack: ['Python', 'Selenium', 'SQL Server', 'Power BI'],
-    image: '/img/work/population-clock.jpg',
+    image: '/img/work/population-clock.webp',
     links: {
       live: 'https://app.powerbi.com/view?r=eyJrIjoiMWNmMGFlMTktN2Q3OS00NjJiLWFkMmUtYTI0NzljOTJmODUwIiwidCI6IjY3MDRjMDE3LTk4ZGEtNDJjOC04YmU4LTQ0ZDIyYjljM2Q0NSIsImMiOjh9',
     },
@@ -584,7 +584,7 @@ export const projects: Project[] = [
     context: { en: 'NCSI, Oman', ar: 'المركز الوطني للإحصاء، عُمان' },
     category: 'software',
     stack: ['Python', 'Tkinter', 'SQL Server', 'bcrypt'],
-    image: '/img/work/opinion-survey.png',
+    image: '/img/work/opinion-survey.webp',
     links: {},
     caseStudy: {
       problem: {
@@ -611,7 +611,7 @@ export const projects: Project[] = [
     },
     category: 'automation',
     stack: ['n8n', 'Gemini', 'Telegram API'],
-    image: '/img/work/ai-hunter.png',
+    image: '/img/work/ai-hunter.webp',
     links: { download: 'https://drive.google.com/uc?export=download&id=16zcOJWpbOQv0wXmVOadhyNLjvXrpuFlC' },
     caseStudy: {
       problem: {
@@ -637,7 +637,7 @@ export const projects: Project[] = [
     },
     category: 'software',
     stack: ['React', 'Vite', 'Tailwind CSS', 'Vercel'],
-    image: '/img/work/tadabbur.png',
+    image: '/img/work/tadabbur.webp',
     links: { live: 'https://tadabbur-platform.vercel.app/' },
   },
   {
@@ -745,7 +745,7 @@ export const projects: Project[] = [
     },
     category: 'bi',
     stack: ['Power BI', 'DAX'],
-    image: '/img/work/bmw-sales.png',
+    image: '/img/work/bmw-sales.webp',
     links: { live: 'https://www.novypro.com/profile_about/alhasan-gamalmahmoud?Popup=memberProject&Data=1738612266438x964976572178589200' },
   },
   {
@@ -757,7 +757,7 @@ export const projects: Project[] = [
     },
     category: 'bi',
     stack: ['Power BI', 'DAX'],
-    image: '/img/work/car-rental.png',
+    image: '/img/work/car-rental.webp',
     links: { live: 'https://www.novypro.com/profile_about/alhasan-gamalmahmoud?Popup=memberProject&Data=1747588166626x471930264802895360' },
   },
   {
@@ -769,7 +769,7 @@ export const projects: Project[] = [
     },
     category: 'bi',
     stack: ['Power BI', 'DAX'],
-    image: '/img/work/travel.png',
+    image: '/img/work/travel.webp',
     links: { live: 'https://www.novypro.com/profile_about/alhasan-gamalmahmoud?Popup=memberProject&Data=1738673047688x688733519402589400' },
   },
   {
@@ -781,7 +781,7 @@ export const projects: Project[] = [
     },
     category: 'bi',
     stack: ['Power BI', 'DAX'],
-    image: '/img/work/hospital-er.png',
+    image: '/img/work/hospital-er.webp',
     links: { live: 'https://www.novypro.com/profile_about/alhasan-gamalmahmoud?Popup=memberProject&Data=1738859144954x370608142424879500' },
   },
   {
@@ -817,7 +817,7 @@ export const projects: Project[] = [
     },
     category: 'automation',
     stack: ['n8n', 'Weather API', 'Telegram API'],
-    image: '/img/work/weather-bot.png',
+    image: '/img/work/weather-bot.webp',
     links: { download: 'https://drive.google.com/uc?export=download&id=12s4XvCJAF5OhGlBW6b64Zd-K7TV_ogvG' },
   },
   {
@@ -829,7 +829,7 @@ export const projects: Project[] = [
     },
     category: 'automation',
     stack: ['n8n', 'Gemini', 'JavaScript'],
-    image: '/img/work/lunch-agent.png',
+    image: '/img/work/lunch-agent.webp',
     links: { download: 'https://drive.google.com/uc?export=download&id=1AkJNPRCx7oDnsmieXVyHnRckC1B2NtNy' },
   },
   {
@@ -900,11 +900,11 @@ export const gallery: GalleryItem[] = [
   { src: '/img/teaching/sig-04.webp', group: 'sig', caption: { en: 'From raw figures to a working dashboard', ar: 'من الأرقام الخام إلى لوحة معلومات تعمل' } },
   { src: '/img/teaching/sig-05.webp', group: 'sig', caption: { en: 'Hands-on exercises with SIG participants', ar: 'تمارين عملية مع المشاركين في SIG' } },
   { src: '/img/teaching/sig-06.webp', group: 'sig', caption: { en: 'Briefing on national economic indicators', ar: 'إيجاز حول المؤشرات الاقتصادية الوطنية' } },
-  { src: '/img/teaching/sig-07.png', group: 'sig', caption: { en: 'Closing the executive programme', ar: 'ختام البرنامج التنفيذي' } },
-  { src: '/img/teaching/ncsi-01.jpeg', group: 'ncsi', caption: { en: 'Women in Oman dashboard training, Ministry of Social Development', ar: 'تدريب لوحة المرأة في عُمان، وزارة التنمية الاجتماعية' } },
-  { src: '/img/teaching/ncsi-02.jpeg', group: 'ncsi', caption: { en: 'Reading indicators for evidence-based policy', ar: 'قراءة المؤشرات لصنع سياسات مبنية على الأدلة' } },
-  { src: '/img/teaching/ncsi-03.jpeg', group: 'ncsi', caption: { en: 'Demographics, education and labour-market indicators', ar: 'مؤشرات السكان والتعليم وسوق العمل' } },
-  { src: '/img/teaching/ncsi-04.jpeg', group: 'ncsi', caption: { en: 'With the ministry team', ar: 'مع فريق الوزارة' } },
+  { src: '/img/teaching/sig-07.webp', group: 'sig', caption: { en: 'Closing the executive programme', ar: 'ختام البرنامج التنفيذي' } },
+  { src: '/img/teaching/ncsi-01.webp', group: 'ncsi', caption: { en: 'Women in Oman dashboard training, Ministry of Social Development', ar: 'تدريب لوحة المرأة في عُمان، وزارة التنمية الاجتماعية' } },
+  { src: '/img/teaching/ncsi-02.webp', group: 'ncsi', caption: { en: 'Reading indicators for evidence-based policy', ar: 'قراءة المؤشرات لصنع سياسات مبنية على الأدلة' } },
+  { src: '/img/teaching/ncsi-03.webp', group: 'ncsi', caption: { en: 'Demographics, education and labour-market indicators', ar: 'مؤشرات السكان والتعليم وسوق العمل' } },
+  { src: '/img/teaching/ncsi-04.webp', group: 'ncsi', caption: { en: 'With the ministry team', ar: 'مع فريق الوزارة' } },
   { src: '/img/teaching/salamair-01.jpg', group: 'salamair', caption: { en: 'Power BI workshop at SalamAir', ar: 'ورشة Power BI في طيران السلام' } },
   { src: '/img/teaching/salamair-02.jpg', group: 'salamair', caption: { en: 'Building operational dashboards with the SalamAir team', ar: 'بناء لوحات تشغيلية مع فريق طيران السلام' } },
   { src: '/img/teaching/salamair-03.jpg', group: 'salamair', caption: { en: 'SalamAir × Talent Arabia', ar: 'طيران السلام × Talent Arabia' } },

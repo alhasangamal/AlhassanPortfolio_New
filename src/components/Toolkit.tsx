@@ -19,7 +19,7 @@ export default function Toolkit() {
             style={{ '--d': `${(gi % 3) * 110}ms`, rotate: `${TILT[gi]}deg` } as CSSProperties}
           >
             <div className="ticket h-full">
-              <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#46587c]">{String(gi + 1).padStart(2, '0')}</p>
+              <p className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-[#46587c]">{String(gi + 1).padStart(2, '0')}</p>
               <h3 className="anton mt-1 text-[1.9rem]">{pick(g.group)}</h3>
               <ul className="stagger mt-4 flex flex-wrap gap-2 border-t-[1.5px] border-dotted border-[#2a2a2a] pt-4">
                 {g.items.map((s, i) => {

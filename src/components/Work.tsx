@@ -134,7 +134,7 @@ export default function Work() {
             {(['all', ...usedCats] as const).map((c) => (
               <button key={c} type="button" className="tag tag-sm" aria-pressed={filter === c} onClick={() => { setFilter(c); setExpanded(false); }}>
                 {c === 'all' ? t('work.all') : pick(categories[c])}
-                <span className="text-[10px] font-bold opacity-50">{c === 'all' ? rest.length : rest.filter((p) => p.category === c).length}</span>
+                <span className="text-[11px] font-bold opacity-50">{c === 'all' ? rest.length : rest.filter((p) => p.category === c).length}</span>
               </button>
             ))}
           </div>
@@ -153,7 +153,7 @@ export default function Work() {
                     <img src={p.image} alt="" loading="lazy" className="aspect-[16/9] w-full object-cover object-top transition-transform duration-700 hover:scale-105" />
                   </button>
                 )}
-                <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#46587c]">{pick(categories[p.category])}</p>
+                <p className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-[#46587c]">{pick(categories[p.category])}</p>
                 <h4 className="mt-1">
                   <button type="button" onClick={() => setSelected(p)} className="anton text-start text-[1.6rem] transition-colors hover:text-[rgb(29_78_216)]">
                     {pick(p.title)}

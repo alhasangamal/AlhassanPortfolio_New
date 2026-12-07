@@ -23,7 +23,7 @@ export default function ProjectLinks({ p, compact = false }: { p: Project; compa
           rel="noopener noreferrer"
           aria-label={compact ? `${label} — ${pick(p.title)}` : undefined}
           title={compact ? label : undefined}
-          className="inline-flex items-center gap-1.5 text-sm text-ink transition-colors hover:text-accent"
+          className="inline-flex items-center gap-1.5 text-sm text-ink transition-colors hover:text-accent [@media(pointer:coarse)]:min-h-[40px]"
         >
           <Icon size={15} className={Icon === ArrowUpRight ? 'rtl:-scale-x-100' : ''} />
           {compact ? null : <span className="link-u">{label}</span>}
