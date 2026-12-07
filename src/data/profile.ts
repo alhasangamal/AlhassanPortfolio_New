@@ -195,7 +195,7 @@ export const experience: Job[] = [
     id: 'fresh',
     role: { en: 'Data Analyst', ar: 'محلل بيانات' },
     company: { en: 'Fresh Electric for Home Appliances', ar: 'فريش إليكتريك للأجهزة المنزلية' },
-    metrics: [{ value: '20+ h', label: { en: 'saved every week', ar: 'ساعة توفير أسبوعياً' } }, { value: '150+', label: { en: 'distribution points analysed', ar: 'نقطة توزيع تم تحليلها' } }],
+    metrics: [{ value: '20+', label: { en: 'hours saved every week', ar: 'ساعة توفير أسبوعياً' } }, { value: '150+', label: { en: 'distribution points analysed', ar: 'نقطة توزيع تم تحليلها' } }],
     location: { en: 'Cairo, Egypt', ar: 'القاهرة، مصر' },
     sector: { en: 'Retail & manufacturing', ar: 'التصنيع والتجزئة' },
     start: '2020',
