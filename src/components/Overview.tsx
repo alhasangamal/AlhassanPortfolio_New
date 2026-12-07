@@ -13,7 +13,7 @@ function useMilestones() {
   const byYear = new Map<number, string[]>();
   for (const j of [...experience].reverse()) {
     const y = Number(j.start.slice(-4));
-    const short = pick(j.company).replace(/\s*\(.*\)$/, '').split(' for ')[0];
+    const short = j.short ? pick(j.short) : pick(j.company).replace(/\s*\(.*\)$/, '').replace(/ for .*$/, '');
     byYear.set(y, [...(byYear.get(y) ?? []), short]);
   }
   return [...byYear.entries()].map(([year, names]) => ({
@@ -99,7 +99,7 @@ export default function Overview() {
               {lang === 'ar' ? 'المسار المهني' : 'career path'} · {person.careerStartYear} → {lang === 'ar' ? 'اليوم' : 'today'}
             </span>
           </p>
-          <div className="relative mx-2 h-20 sm:mx-3">
+          <div className="relative mx-2 h-20 sm:mx-3 sm:h-28">
             <div className="absolute inset-x-0 top-[8px] h-[2px] bg-ink/15" aria-hidden />
             <div className="draw-x absolute inset-x-0 top-[8px] h-[2px] bg-accent" aria-hidden />
             <ol>
@@ -118,7 +118,9 @@ export default function Overview() {
                   >
                     <span className="pop block" style={d(650 + i * 380)}>
                       <span className="anton block text-xl tabular-nums text-ink">{m.year}</span>
-                      <span className="hidden text-xs font-semibold text-ink2 sm:block">{m.names.join(' · ')}</span>
+                      <span className="hidden text-xs font-semibold leading-snug text-ink2 sm:block">
+                        {m.names.map((n) => <span key={n} className="block">{n}</span>)}
+                      </span>
                     </span>
                   </span>
                 </li>

@@ -49,6 +49,8 @@ export type Job = {
   id: string;
   role: L;
   company: L;
+  /** Short name for the career timeline; defaults to the company name. */
+  short?: L;
   location: L;
   start: string; // YYYY or MM/YYYY
   end: string | null; // null = present
@@ -85,6 +87,7 @@ export const experience: Job[] = [
     id: 'ncsi',
     role: { en: 'Data Scientist', ar: 'أخصائي علوم بيانات' },
     company: { en: 'National Centre for Statistics and Information (NCSI)', ar: 'المركز الوطني للإحصاء والمعلومات' },
+    short: { en: 'National Centre for Statistics (NCSI)', ar: 'المركز الوطني للإحصاء' },
     location: { en: 'Muscat, Oman', ar: 'مسقط، عُمان' },
     sector: { en: 'Government statistics', ar: 'الإحصاء الحكومي' },
     start: '2024',
