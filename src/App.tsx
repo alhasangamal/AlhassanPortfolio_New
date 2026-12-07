@@ -12,6 +12,7 @@ import Notes from './components/Notes';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Marquee from './components/Marquee';
+import BackToTop from './components/BackToTop';
 import { ScrollProgress } from './components/motion';
 
 const Assistant = lazy(() => import('./components/Assistant'));
@@ -83,6 +84,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <BackToTop />
       <Suspense fallback={null}>
         <Assistant />
       </Suspense>
