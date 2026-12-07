@@ -83,6 +83,7 @@ A hidden honeypot field filters out simple bots.
 
 1. Import this repository in Vercel (framework preset **Vite**; build `npm run build`, output `dist`).
 2. Optionally add the environment variables above.
+   The link preview image (`public/og.jpg`) is made absolute at build time from Vercel's production domain, or from `VITE_SITE_URL` if you set it (for a custom domain).
 3. Every push to `main` redeploys automatically.
 
 ## Project structure

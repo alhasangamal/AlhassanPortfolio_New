@@ -1,4 +1,4 @@
-import { useRef, type CSSProperties } from 'react';
+import { useRef, useState, type CSSProperties } from 'react';
 import { useLang } from '../i18n';
 import { gallery, training } from '../data/profile';
 import Section from './Section';
@@ -23,6 +23,15 @@ export default function Teaching() {
   };
 
   const L = (en: string, ar: string) => (lang === 'ar' ? ar : en);
+  // Topics stay one click away so the cards scan as a set rather than a wall of text.
+  const [openCards, setOpenCards] = useState<Set<string>>(new Set());
+  const toggleCard = (id: string) =>
+    setOpenCards((s) => {
+      const n = new Set(s);
+      if (n.has(id)) n.delete(id);
+      else n.add(id);
+      return n;
+    });
 
   return (
     <Section id="teaching" num="04" kicker={t('teach.kicker')} title={t('teach.title')} aside={<p>{t('teach.lead')}</p>}>
@@ -44,7 +53,16 @@ export default function Teaching() {
                     <div className="dotrow !text-[10.5px]"><span>{L('Period', 'الفترة')}</span><span>{tr.period}</span></div>
                     <div className="dotrow !text-[10.5px]"><span>{L('Place', 'المكان')}</span><span>{pick(tr.location)}</span></div>
                   </div>
-                  <ul className="mt-3 space-y-1.5">
+                  <button
+                    type="button"
+                    onClick={() => toggleCard(tr.id)}
+                    aria-expanded={openCards.has(tr.id)}
+                    className="mt-3 inline-flex items-center gap-1.5 text-[12px] font-bold text-[rgb(29_78_216)] hover:underline"
+                  >
+                    {openCards.has(tr.id) ? L('Hide topics', 'إخفاء المحاور') : L(`What we covered (${tr.highlights.length})`, `محاور التدريب (${tr.highlights.length})`)}
+                    <span aria-hidden className={`transition-transform ${openCards.has(tr.id) ? '-scale-y-100' : ''}`}>↓</span>
+                  </button>
+                  <ul className={`mt-2 space-y-1.5 ${openCards.has(tr.id) ? '' : 'hidden'}`}>
                     {tr.highlights.map((h, k) => (
                       <li key={k} className="flex gap-2 text-[12.5px] leading-snug text-[#1e2e52]">
                         <span aria-hidden className="font-bold text-[rgb(29_78_216)]">—</span>

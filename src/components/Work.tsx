@@ -5,6 +5,7 @@ import { categories, contact, projects, type Category, type Project } from '../d
 import Section from './Section';
 import ProjectDialog from './ProjectDialog';
 import ProjectLinks from './ProjectLinks';
+import Metrics from './Metrics';
 
 const Arrow = () => (
   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden className="flip-rtl">
@@ -91,6 +92,7 @@ export default function Work() {
                     <div className="dotrow"><span>{L('Type', 'النوع')}</span><span>{pick(categories[p.category])}</span></div>
                     <div className="dotrow"><span>{L('Stack', 'التقنيات')}</span><span>{p.stack.slice(0, 3).join(' · ')}</span></div>
                   </div>
+                  <Metrics items={p.metrics} className="mt-4" />
                 </div>
               </div>
 

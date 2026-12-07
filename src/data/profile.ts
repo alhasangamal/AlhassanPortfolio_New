@@ -57,7 +57,11 @@ export type Job = {
   summary: L;
   highlights: L[];
   sector: L;
+  /** Headline results, shown as figures on the ticket (taken from the highlights). */
+  metrics?: Metric[];
 };
+
+export type Metric = { value: string; label: L };
 
 export const experience: Job[] = [
   {
@@ -88,6 +92,11 @@ export const experience: Job[] = [
     role: { en: 'Data Scientist', ar: 'أخصائي علوم بيانات' },
     company: { en: 'National Centre for Statistics and Information (NCSI)', ar: 'المركز الوطني للإحصاء والمعلومات' },
     short: { en: 'National Centre for Statistics (NCSI)', ar: 'المركز الوطني للإحصاء' },
+    metrics: [
+      { value: '90%', label: { en: 'more reliable data', ar: 'تحسّن في موثوقية البيانات' } },
+      { value: '100%', label: { en: 'cross-sector integrity', ar: 'تكامل البيانات بين القطاعات' } },
+      { value: '5', label: { en: 'frameworks adopted', ar: 'أطر تحليلية معتمدة' } },
+    ],
     location: { en: 'Muscat, Oman', ar: 'مسقط، عُمان' },
     sector: { en: 'Government statistics', ar: 'الإحصاء الحكومي' },
     start: '2024',
@@ -150,6 +159,7 @@ export const experience: Job[] = [
     id: 'tamkeen',
     role: { en: 'Data Analyst', ar: 'محلل بيانات' },
     company: { en: 'Al Ahly Tamkeen for Microfinance', ar: 'الأهلي تمكين للتمويل الأصغر' },
+    metrics: [{ value: '30%', label: { en: 'better capital allocation', ar: 'كفاءة أعلى في توزيع رأس المال' } }],
     location: { en: 'Cairo, Egypt', ar: 'القاهرة، مصر' },
     sector: { en: 'Microfinance', ar: 'التمويل الأصغر' },
     start: '2022',
@@ -185,6 +195,7 @@ export const experience: Job[] = [
     id: 'fresh',
     role: { en: 'Data Analyst', ar: 'محلل بيانات' },
     company: { en: 'Fresh Electric for Home Appliances', ar: 'فريش إليكتريك للأجهزة المنزلية' },
+    metrics: [{ value: '20+ h', label: { en: 'saved every week', ar: 'ساعة توفير أسبوعياً' } }, { value: '150+', label: { en: 'distribution points analysed', ar: 'نقطة توزيع تم تحليلها' } }],
     location: { en: 'Cairo, Egypt', ar: 'القاهرة، مصر' },
     sector: { en: 'Retail & manufacturing', ar: 'التصنيع والتجزئة' },
     start: '2020',
@@ -413,6 +424,7 @@ export type Project = {
   image?: string;
   featured?: boolean;
   links: { code?: string; live?: string; download?: string; post?: string };
+  metrics?: Metric[];
   caseStudy?: { problem: L; approach: L; outcome: L };
   /** Extra detail blocks shown in the project dialog (my role, components, challenges). */
   sections?: { title: L; items: L[] }[];
@@ -425,6 +437,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     id: 'kangaroo-soft',
+    metrics: [{ value: '8', label: { en: 'connected applications', ar: 'تطبيقات مترابطة' } }, { value: '100%', label: { en: 'print-scale accuracy', ar: 'دقة مقياس الطباعة' } }],
     featured: true,
     title: { en: 'Kangaroo Soft — Cheque Printing & Management', ar: 'Kangaroo Soft — نظام طباعة وإدارة الصكوك' },
     summary: {
@@ -532,6 +545,7 @@ export const projects: Project[] = [
   },
   {
     id: 'population-clock',
+    metrics: [{ value: '2,100+', label: { en: 'daily records collected', ar: 'سجل يومي تم جمعه' } }, { value: '~90%', label: { en: 'less manual effort', ar: 'أقل في الجهد اليدوي' } }],
     featured: true,
     title: { en: 'Omani Population Clock', ar: 'الساعة السكانية العُمانية' },
     summary: {

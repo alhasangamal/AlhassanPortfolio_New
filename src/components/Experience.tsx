@@ -3,6 +3,7 @@ import { Plus } from 'lucide-react';
 import { useLang } from '../i18n';
 import { experience } from '../data/profile';
 import Section from './Section';
+import Metrics from './Metrics';
 
 const TILT = [-0.6, 0.5, -0.4, 0.6, -0.5];
 
@@ -67,6 +68,7 @@ export default function Experience() {
                   </span>
                   <span className="sr-only">{isOpen ? t('exp.less') : t('exp.more')}</span>
                 </button>
+                <Metrics items={job.metrics} className="mt-5 border-t-[1.5px] border-dotted border-[#2a2a2a] pt-4" />
 
                 <div
                   id={panelId}

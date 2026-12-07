@@ -1,14 +1,21 @@
 import { useLang } from '../i18n';
-import { experience, training } from '../data/profile';
+
+const DISCIPLINES = [
+  { en: 'Business intelligence', ar: 'ذكاء الأعمال' },
+  { en: 'Machine learning', ar: 'تعلّم الآلة' },
+  { en: 'Data engineering', ar: 'هندسة البيانات' },
+  { en: 'AI automation', ar: 'أتمتة بالذكاء الاصطناعي' },
+  { en: 'Official statistics', ar: 'الإحصاء الرسمي' },
+  { en: 'Corporate training', ar: 'التدريب المؤسسي' },
+];
 
 const TOOLS = ['Power BI', 'SQL Server', 'Python', 'DAX', 'n8n', 'TensorFlow', 'Selenium', 'scikit-learn', 'SSIS', 'Gemini', 'PostgreSQL', 'Airflow'];
 
 /** A slow, endless strip of the tools and organisations behind the work. Pauses on hover. */
 export default function Marquee() {
   const { pick } = useLang();
-  const orgs = [...experience.map((j) => pick(j.company)), ...training.map((tr) => pick(tr.org))].map((s) =>
-    s.replace(/\s*\(.*?\)\s*/g, ' ').trim(),
-  );
+  // Organisations live in the "worked with" strip above; here they become the disciplines instead.
+  const orgs = DISCIPLINES.map(pick);
   const items: { text: string; kind: 'tool' | 'org' }[] = [];
   const max = Math.max(TOOLS.length, orgs.length);
   for (let i = 0; i < max; i++) {

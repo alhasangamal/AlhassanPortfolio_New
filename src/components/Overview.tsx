@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 import { ArrowDownRight, Download, MessageCircle } from 'lucide-react';
 import { useLang } from '../i18n';
-import { contact, experience, person, stats } from '../data/profile';
+import { contact, experience, person, stats, training } from '../data/profile';
 import { openAssistant } from './assistantBus';
 import { CountUp, SplitWords } from './motion';
 
@@ -22,6 +22,17 @@ function useMilestones() {
     pos: last === first ? 0 : ((Math.min(year, last) - first) / (last - first)) * 100,
     current: year === Math.max(...byYear.keys()),
   }));
+}
+
+/** Employers, training clients and the bank behind Kangaroo Soft, de-duplicated. */
+function trustNames(pick: (l: { en: string; ar: string }) => string) {
+  const clean = (s: string) => s.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  const names = [
+    ...experience.map((j) => (j.short ? clean(pick(j.short)) : clean(pick(j.company)).replace(/ for .*$/, ''))),
+    clean(pick({ en: 'Wahda Bank', ar: 'مصرف الوحدة' })),
+    ...training.map((tr) => clean(pick(tr.org)).split(' × ')[0]),
+  ];
+  return [...new Set(names)];
 }
 
 export default function Overview() {
@@ -146,6 +157,20 @@ export default function Overview() {
             </div>
           ))}
         </dl>
+
+        {/* Who the work was for: plain wordmarks, no borrowed logos */}
+        <div className="mt-14 border-t border-ink/10 pt-8" data-reveal>
+          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-muted rtl:tracking-normal">
+            {lang === 'ar' ? 'عملت ودرّبت مع' : 'Worked with & trained teams at'}
+          </p>
+          <ul className="mt-5 flex flex-wrap items-center gap-x-9 gap-y-4">
+            {trustNames(pick).map((n) => (
+              <li key={n} className="text-lg font-extrabold tracking-[-0.02em] text-ink/45 transition-colors duration-300 hover:text-ink sm:text-xl" style={{ fontFamily: 'var(--font-display)' }}>
+                {n}
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );
