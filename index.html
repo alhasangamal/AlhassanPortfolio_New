@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Alhassan Gamal — Data Scientist & Analytics Lead</title>
-    <meta name="description" content="Alhassan Gamal is a data scientist based in Muscat, Oman, working across oil & gas, national statistics and finance — Power BI, SQL, Python, machine learning and AI automation." />
+    <meta name="description" content="Alhassan Gamal is a data scientist based in the United Arab Emirates, working across oil & gas, national statistics and finance — Power BI, SQL, Python, machine learning and AI automation." />
     <meta name="author" content="Alhassan Gamal" />
     <meta name="theme-color" content="#f7faff" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <meta property="og:type" content="profile" />
     <meta property="og:title" content="Alhassan Gamal — Data Scientist & Analytics Lead" />
-    <meta property="og:description" content="Dashboards, models and automations that people actually use to decide." />
+    <meta property="og:description" content="I turn raw data into decisions: dashboards teams open every morning, models they can trust, and automations that run while they sleep." />
     <meta property="og:image" content="/img/portrait-hd.jpg" />
     <meta name="twitter:card" content="summary" />
 
@@ -42,12 +42,136 @@
         "name": "Alhassan Gamal",
         "alternateName": "الحسن جمال",
         "jobTitle": "Data Scientist",
-        "address": { "@type": "PostalAddress", "addressLocality": "Muscat", "addressCountry": "OM" },
+        "address": { "@type": "PostalAddress", "addressCountry": "AE" },
         "sameAs": ["https://www.linkedin.com/in/alhasan-gamal-480473173/", "https://github.com/alhasangamal"]
       }
     </script>
+
+    <style>
+      /* Loading screen: the AG mark draws itself while raw data turns into a rising chart. */
+      html.is-loading { overflow: hidden; }
+      #loader {
+        position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
+        background: radial-gradient(120% 80% at 50% 0%, #ffffff 0%, #eef4ff 45%, #c9dcfb 80%, #8fb5f3 100%);
+        color: #0b1f44; font-family: 'Plus Jakarta Sans', 'Inter', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+        transition: clip-path 0.95s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.4s ease 0.55s;
+        clip-path: inset(0 0 0 0);
+      }
+      #loader.out { clip-path: inset(0 0 100% 0); opacity: 0; pointer-events: none; }
+      #loader .ld-box { display: flex; flex-direction: column; align-items: center; gap: 22px; width: min(380px, 82vw); }
+      #loader .ld-mark { width: 104px; height: 104px; border-radius: 26px; box-shadow: 0 22px 50px -18px rgba(29, 78, 216, 0.6); animation: ld-pop 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+      #loader .ld-mark .s { stroke-dasharray: 1; stroke-dashoffset: 1; animation: ld-draw 0.75s cubic-bezier(0.6, 0, 0.3, 1) forwards; }
+      #loader .ld-mark .s2 { animation-delay: 0.55s; animation-duration: 0.35s; }
+      #loader .ld-mark .s3 { animation-delay: 0.7s; animation-duration: 0.8s; }
+      #loader .ld-mark .dot { transform-box: fill-box; transform-origin: center; transform: scale(0); animation: ld-dot 0.5s cubic-bezier(0.2, 1.6, 0.4, 1) 1.35s forwards; }
+      #loader .ld-mark .ring { transform-box: fill-box; transform-origin: center; opacity: 0; animation: ld-ring 1.6s ease-out 1.6s infinite; }
+      #loader .ld-name { font-weight: 800; font-size: 26px; letter-spacing: -0.02em; overflow: hidden; line-height: 1.25; }
+      #loader .ld-name span { display: inline-block; transform: translateY(110%); animation: ld-up 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0.35s forwards; }
+      #loader .ld-chart { direction: ltr; display: flex; align-items: flex-end; gap: 5px; height: 46px; width: 100%; }
+      #loader .ld-chart i { flex: 1; height: 6%; border-radius: 4px 4px 2px 2px; background: #bcd2f7; transition: height 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.2), background-color 0.4s; }
+      #loader .ld-chart i.on { background: linear-gradient(180deg, #3b82f6, #1d4ed8); }
+      #loader .ld-meta { display: flex; justify-content: space-between; align-items: baseline; width: 100%; font-family: 'Inter', 'IBM Plex Sans Arabic', system-ui, sans-serif; font-size: 12px; font-weight: 600; color: #46587c; letter-spacing: 0.02em; }
+      #loader .ld-pct { font-variant-numeric: tabular-nums; font-weight: 800; color: #1d4ed8; font-size: 13px; }
+      #loader .ld-bar { width: 100%; height: 3px; border-radius: 3px; background: rgba(29, 78, 216, 0.14); overflow: hidden; margin-top: -12px; }
+      #loader .ld-bar b { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #1d4ed8, #60a5fa); border-radius: 3px; }
+      :root[dir='rtl'] #loader .ld-bar b { margin-inline-start: auto; }
+      #loader .ar, :root[lang='ar'] #loader .en { display: none !important; }
+      :root[lang='ar'] #loader .ar { display: inline-block !important; }
+      @keyframes ld-draw { to { stroke-dashoffset: 0; } }
+      @keyframes ld-dot { to { transform: scale(1); } }
+      @keyframes ld-ring { 0% { opacity: 0.7; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
+      @keyframes ld-pop { from { opacity: 0; transform: scale(0.6) rotate(-8deg); } }
+      @keyframes ld-up { to { transform: translateY(0); } }
+      @media (prefers-reduced-motion: reduce) {
+        #loader, #loader * { animation-duration: 1ms !important; animation-delay: 0ms !important; transition-duration: 1ms !important; }
+      }
+    </style>
   </head>
   <body>
+
+    <div id="loader" role="status" aria-live="polite" aria-label="Loading">
+      <div class="ld-box">
+        <svg class="ld-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0b1f44"/></linearGradient></defs>
+          <rect width="64" height="64" rx="16" fill="url(#ldg)"/>
+          <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+            <path class="s" pathLength="1" stroke-width="5.4" d="M9.5 46 L19.5 18 L29.5 46"/>
+            <path class="s s2" pathLength="1" stroke-width="3.4" d="M14 37.5 L19 34.5 L25 36"/>
+            <path class="s s3" pathLength="1" stroke-width="5.4" d="M51.7 22.8 A12 12 0 1 0 56 32 H47.5"/>
+          </g>
+          <circle class="ring" cx="47.5" cy="32" r="4.1" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+          <circle class="dot" cx="47.5" cy="32" r="4.1" fill="#93c5fd" stroke="#fff" stroke-width="2"/>
+        </svg>
+        <div class="ld-name"><span class="en">Alhassan Gamal</span><span class="ar">الحسن جمال</span></div>
+        <div class="ld-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="ld-meta"><span class="ld-stage"></span><span class="ld-pct">0%</span></div>
+        <div class="ld-bar" aria-hidden="true"><b></b></div>
+      </div>
+    </div>
+    <script>
+      // Loading screen driver. The hero calls window.__loader.finish() once fonts and the portrait are ready.
+      (function () {
+        var el = document.getElementById('loader');
+        if (!el) return;
+        var root = document.documentElement;
+        root.classList.add('is-loading');
+        var ar = root.lang === 'ar';
+        var stages = ar
+          ? ['جمع البيانات…', 'تنظيف البيانات وتهيئتها…', 'تدريب النموذج…', 'الرؤية جاهزة ✓']
+          : ['Collecting raw data…', 'Cleaning & shaping…', 'Training the model…', 'Insight ready ✓'];
+        // A noisy series that settles into a rising trend: raw data becoming a clear signal.
+        var heights = [18, 34, 22, 41, 30, 48, 39, 57, 52, 66, 61, 76, 84, 96];
+        var bars = el.querySelectorAll('.ld-chart i');
+        var stageEl = el.querySelector('.ld-stage');
+        var pctEl = el.querySelector('.ld-pct');
+        var fill = el.querySelector('.ld-bar b');
+        var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var seen = false;
+        try { seen = sessionStorage.getItem('ld-seen') === '1'; sessionStorage.setItem('ld-seen', '1'); } catch (e) {}
+        var minTime = reduced ? 0 : seen ? 700 : 2100;
+        var start = performance.now();
+        var p = 0, target = 88, finishing = false, resolveGone, gone = new Promise(function (r) { resolveGone = r; });
+        var lastStage = -1;
+        function render() {
+          var v = Math.min(100, Math.round(p));
+          pctEl.textContent = v + '%';
+          fill.style.width = v + '%';
+          var lit = Math.round((v / 100) * bars.length);
+          for (var i = 0; i < bars.length; i++) {
+            bars[i].style.height = (i < lit ? heights[i] : 6) + '%';
+            bars[i].className = i < lit ? 'on' : '';
+          }
+          var s = v >= 100 ? 3 : v >= 66 ? 2 : v >= 30 ? 1 : 0;
+          if (s !== lastStage) { stageEl.textContent = stages[s]; lastStage = s; }
+        }
+        function leave() {
+          setTimeout(function () {
+            el.classList.add('out');
+            root.classList.remove('is-loading');
+            resolveGone();
+            setTimeout(function () { el.remove(); }, 1100);
+          }, reduced ? 0 : 380);
+        }
+        var timer = setInterval(function () {
+          var t = performance.now() - start;
+          // Before finish(), creep towards 88% (paced so the story reads); after, run to 100%.
+          var cap = finishing ? 100 : Math.min(target, 20 + (t / Math.max(minTime, 1)) * 70);
+          p += (cap - p) * (finishing ? 0.22 : 0.09);
+          if (finishing && 100 - p < 0.6) { p = 100; render(); clearInterval(timer); leave(); return; }
+          render();
+        }, 40);
+        render();
+        window.__loader = {
+          finish: function () {
+            var wait = Math.max(0, minTime - (performance.now() - start));
+            setTimeout(function () { finishing = true; }, wait);
+            return gone;
+          },
+        };
+        // Never trap a visitor: leave after 7s whatever happens.
+        setTimeout(function () { window.__loader.finish(); }, 7000);
+      })();
+    </script>
     <div id="root"></div>
     <noscript>
       <p style="padding:2rem;font-family:sans-serif">Alhassan Gamal — Data Scientist. Email: alhasangamal19@gmail.com · LinkedIn: linkedin.com/in/alhasan-gamal-480473173</p>

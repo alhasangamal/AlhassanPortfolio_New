@@ -631,4 +631,4 @@
 /* Logo placements inside the dive */
 .dv-card .dv-card-mark { position: absolute; right: 16px; top: 44px; }
 .dv-logo { display: inline-flex; align-items: center; gap: calc(var(--n) * 10px); }
-.dv-logo-mark { width: calc(var(--n) * 30px); height: calc(var(--n) * 30px); filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.18)); }
+.dv-logo-mark { width: calc(var(--n) * 30px); height: calc(var(--n) * 30px); border-radius: 25%; box-shadow: 0 6px 16px -6px rgba(29, 78, 216, 0.5); }

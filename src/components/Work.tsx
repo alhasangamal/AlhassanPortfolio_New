@@ -16,6 +16,8 @@ export default function Work() {
   const { t, pick, lang } = useLang();
   const [filter, setFilter] = useState<Category | 'all'>('all');
   const [selected, setSelected] = useState<Project | null>(null);
+  const [expanded, setExpanded] = useState(false);
+  const PREVIEW = 6;
 
   const featured = projects.filter((p) => p.featured);
   const rest = projects.filter((p) => !p.featured);
@@ -25,7 +27,9 @@ export default function Work() {
     return (Object.keys(categories) as Category[]).filter((c) => set.has(c));
   }, [rest]);
 
-  const shown = filter === 'all' ? rest : rest.filter((p) => p.category === filter);
+  const matching = filter === 'all' ? rest : rest.filter((p) => p.category === filter);
+  // Six cards first; the rest on request, so the section stays a scan rather than a scroll marathon.
+  const shown = expanded ? matching : matching.slice(0, PREVIEW);
 
   const followCursor = (e: MouseEvent<HTMLButtonElement>) => {
     const r = e.currentTarget.getBoundingClientRect();
@@ -126,7 +130,7 @@ export default function Work() {
           </div>
           <div role="group" aria-label={t('work.archive')} className="flex flex-wrap gap-2.5">
             {(['all', ...usedCats] as const).map((c) => (
-              <button key={c} type="button" className="tag tag-sm" aria-pressed={filter === c} onClick={() => setFilter(c)}>
+              <button key={c} type="button" className="tag tag-sm" aria-pressed={filter === c} onClick={() => { setFilter(c); setExpanded(false); }}>
                 {c === 'all' ? t('work.all') : pick(categories[c])}
                 <span className="text-[10px] font-bold opacity-50">{c === 'all' ? rest.length : rest.filter((p) => p.category === c).length}</span>
               </button>
@@ -165,7 +169,13 @@ export default function Work() {
           ))}
         </ul>
 
-        <p className="mt-10">
+        <p className="mt-10 flex flex-wrap items-center gap-3">
+          {matching.length > PREVIEW && (
+            <button type="button" className="tag" aria-expanded={expanded} onClick={() => setExpanded((v) => !v)}>
+              {expanded ? L('Show fewer', 'عرض أقل') : L(`Show all ${matching.length} projects`, `عرض كل المشاريع (${matching.length})`)}
+              <span aria-hidden className={`transition-transform duration-300 ${expanded ? '-scale-y-100' : ''}`}>↓</span>
+            </button>
+          )}
           <a href={contact.novypro} target="_blank" rel="noopener noreferrer" className="tag tag-ghost">
             {t('work.portfolio')}
             <ArrowUpRight size={14} className="rtl:-scale-x-100" />

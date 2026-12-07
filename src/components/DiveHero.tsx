@@ -284,6 +284,7 @@ export default function DiveHero() {
     if (!s) return;
     if (reduced()) {
       s.removeAttribute('data-pre');
+      window.__loader?.finish();
       return;
     }
     let done = false;
@@ -334,8 +335,11 @@ export default function DiveHero() {
       img.addEventListener('load', () => r(), { once: true });
       img.addEventListener('error', () => r(), { once: true });
     });
-    Promise.race([Promise.all([document.fonts?.ready, imgReady]), new Promise((r) => setTimeout(r, 2500))]).then(() => requestAnimationFrame(enter));
-    const failsafe = setTimeout(enter, 4000);
+    // Wait for fonts and the portrait, then lift the loading screen; the entrance plays as it lifts.
+    Promise.race([Promise.all([document.fonts?.ready, imgReady]), new Promise((r) => setTimeout(r, 2500))])
+      .then(() => window.__loader?.finish())
+      .then(() => requestAnimationFrame(enter));
+    const failsafe = setTimeout(enter, 8000);
     return () => clearTimeout(failsafe);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
