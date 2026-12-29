@@ -62,6 +62,7 @@ export default function Contact() {
 
   const channels = [
     { icon: Mail, label: contact.email, href: `mailto:${contact.email}` },
+    { icon: Mail, label: contact.email2, href: `mailto:${contact.email2}` },
     ...contact.phones.map((p) => ({ icon: Phone, label: p.display, href: `tel:${p.tel}` })),
     { icon: MessageCircle, label: 'WhatsApp', href: contact.whatsapp },
     { icon: Linkedin, label: 'LinkedIn', href: contact.linkedin },

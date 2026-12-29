@@ -33,9 +33,10 @@ export const person = {
 };
 
 export const contact = {
+  /** Main address; the contact form delivers here. */
   email: 'alhasangamal19@gmail.com',
+  email2: 'alhassangamal@icloud.com',
   phones: [
-    { label: { en: 'Oman', ar: 'عُمان' } as L, display: '+968 9805 4031', tel: '+96898054031' },
     { label: { en: 'Egypt', ar: 'مصر' } as L, display: '+20 103 325 7024', tel: '+201033257024' },
   ],
   whatsapp: 'https://wa.me/201033257024',

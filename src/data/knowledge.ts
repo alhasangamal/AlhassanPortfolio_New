@@ -45,7 +45,7 @@ export function buildChunks(lang: Lang): Chunk[] {
     anchor: '#contact',
     title: ar ? 'التواصل' : 'Contact',
     text: [
-      `${ar ? 'البريد' : 'Email'}: ${contact.email}.`,
+      `${ar ? 'البريد' : 'Email'}: ${contact.email}, ${contact.email2}.`,
       ...contact.phones.map((p) => `${ar ? 'هاتف' : 'Phone'} (${p.label[lang]}): ${p.display}.`),
       `WhatsApp: ${contact.whatsapp}.`,
       `LinkedIn: ${contact.linkedin}.`,

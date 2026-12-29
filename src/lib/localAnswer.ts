@@ -154,7 +154,7 @@ export function localAnswer(question: string, uiLang: Lang): string {
         answers.push(
           (ar ? '**طرق التواصل:**\n' : '**How to reach him:**\n') +
             [
-              `- ${ar ? 'البريد' : 'Email'}: [${contact.email}](mailto:${contact.email})`,
+              `- ${ar ? 'البريد' : 'Email'}: [${contact.email}](mailto:${contact.email}) · [${contact.email2}](mailto:${contact.email2})`,
               ...contact.phones.map((ph) => `- ${ar ? 'هاتف' : 'Phone'} (${p(ph.label)}): ${ph.display}`),
               `- [WhatsApp](${contact.whatsapp}) · [LinkedIn](${contact.linkedin})`,
               `- ${ar ? 'أو استخدم' : 'Or use the'} [${ar ? 'نموذج التواصل' : 'contact form'}](#contact)`,
