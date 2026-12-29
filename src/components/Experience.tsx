@@ -54,6 +54,7 @@ export default function Experience() {
                       </span>
                       <span className="text-xs font-bold uppercase tracking-[0.12em] text-[#46587c]">{pick(job.sector)}</span>
                     </span>
+                    {job.logo && <img src={job.logo} alt="" width={664} height={211} loading="lazy" className="mt-5 h-12 w-auto sm:h-14" />}
                     <span className="anton mt-3 block text-[2.1rem] transition-colors group-hover:text-[rgb(29_78_216)] sm:text-5xl">
                       {pick(job.company).replace(/\s*\(.*\)$/, '')}
                     </span>

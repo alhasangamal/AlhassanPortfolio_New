@@ -50,6 +50,8 @@ export type Job = {
   id: string;
   role: L;
   company: L;
+  /** Company logo for a white card, in public/. */
+  logo?: string;
   /** Short name for the career timeline; defaults to the company name. */
   short?: L;
   location: L;
@@ -69,6 +71,7 @@ export const experience: Job[] = [
     id: 'saipem',
     role: { en: 'Senior Data Analyst', ar: 'محلل بيانات أول' },
     company: { en: 'Saipem', ar: 'سايبم (Saipem)' },
+    logo: '/img/company/saipem.svg',
     location: { en: 'United Arab Emirates', ar: 'الإمارات العربية المتحدة' },
     sector: { en: 'Oil & Gas', ar: 'النفط والغاز' },
     start: '2026',

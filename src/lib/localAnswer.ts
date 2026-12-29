@@ -202,15 +202,15 @@ export function answer(question: string, uiLang: Lang, previous?: Topic): Reply 
       case 'current': {
         const j = experience.find((q) => q.end === null) ?? experience[0];
         return say(
-          `He is currently **${p(j.role)}** at **${p(j.company)}** (${p(j.location)}), since ${j.start}. ${p(j.summary)}\n\nAlongside it, he works part-time as an Oracle APEX & PL/SQL developer at **${p(partTime.company)}**.`,
-          `يعمل حالياً **${p(j.role)}** في **${p(j.company)}** (${p(j.location)}) منذ ${j.start}. ${p(j.summary)}\n\nوإلى جانب ذلك يعمل بدوام جزئي مطوّر Oracle APEX و PL/SQL في **${p(partTime.company)}**.`,
+          `He is currently **${p(j.role)}** at **${p(j.company)}** (${p(j.location)}), since ${j.start}. ${p(j.summary)}`,
+          `يعمل حالياً **${p(j.role)}** في **${p(j.company)}** (${p(j.location)}) منذ ${j.start}. ${p(j.summary)}`,
         );
       }
       case 'experience':
       case 'a_when':
         return (
           say(`**${stats.years}+ years of experience:**\n`, `**أكثر من ${stats.years} سنوات خبرة:**\n`) +
-          list(jobs.map((j) => `**${p(j.company)}** — ${p(j.role)} (${period(j.start, j.end)})`))
+          list(experience.map((j) => `**${p(j.company)}** — ${p(j.role)} (${period(j.start, j.end)})`))
         );
       case 'years':
         return say(`**${stats.years}+ years** in data, since ${person.careerStartYear}, with ${stats.employers} employers.`, `أكثر من **${stats.years} سنوات** في مجال البيانات منذ ${person.careerStartYear}، مع ${stats.employers} جهات عمل.`);

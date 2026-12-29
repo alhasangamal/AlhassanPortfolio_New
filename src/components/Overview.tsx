@@ -93,6 +93,7 @@ export default function Overview() {
                 </span>
                 {t('hero.now')}
               </p>
+              {current.logo && <img src={current.logo} alt="" width={664} height={211} className="mt-4 h-14 w-auto" />}
               <p className="anton mt-3 text-[2.6rem]">{pick(current.company).replace(/\s*\(.*\)$/, '')}</p>
               <div className="mt-3">
                 <div className="dotrow"><span>{lang === 'ar' ? 'الدور' : 'Role'}</span><span>{pick(current.role)}</span></div>
