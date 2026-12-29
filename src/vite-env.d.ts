@@ -11,5 +11,5 @@ interface ImportMeta {
 
 interface Window {
   /** Loading screen in index.html; finish() resolves when it starts lifting. */
-  __loader?: { finish(): Promise<void> };
+  __loader?: { finish(): Promise<void>; /** Set on a refresh: no loading screen and no entrance animation. */ skip?: boolean };
 }

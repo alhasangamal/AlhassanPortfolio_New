@@ -196,6 +196,14 @@ export default function DiveHero() {
   const [busy, setBusy] = useState(false);
   const [dialog, setDialog] = useState<Project | null>(null);
 
+  // Screenshots load when their case is on screen or next to it, then stay loaded.
+  const shotsSeen = useRef(new Set<number>());
+  const near = (i: number) => {
+    const gap = Math.abs(i - idx);
+    if (gap <= 1 || (modeR.current === 'case' && gap === cases.length - 1)) shotsSeen.current.add(i);
+    return shotsSeen.current.has(i);
+  };
+
   const sec = useRef<HTMLElement>(null);
   const frame = useRef<HTMLDivElement>(null);
   const laptop = useRef<HTMLDivElement>(null);
@@ -293,6 +301,11 @@ export default function DiveHero() {
     if (reduced()) {
       s.removeAttribute('data-pre');
       window.__loader?.finish();
+      return;
+    }
+    if (window.__loader?.skip) {
+      s.removeAttribute('data-pre');
+      sway();
       return;
     }
     let done = false;
@@ -653,7 +666,7 @@ export default function DiveHero() {
               }}
             >
               {cases.map((cs, i) => (
-                <img key={cs.id} className={`dv-shot ${i === idx ? 'on' : ''}`} src={cs.p.image} alt={i === idx ? pick(cs.p.title) : ''} loading={i < 2 ? 'eager' : 'lazy'} draggable={false} />
+                <img key={cs.id} className={`dv-shot ${i === idx ? 'on' : ''}`} src={near(i) ? cs.p.image : undefined} alt={i === idx ? pick(cs.p.title) : ''} draggable={false} />
               ))}
               <div className="dv-flash" ref={flash} />
             </div>

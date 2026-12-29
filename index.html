@@ -116,6 +116,14 @@
       (function () {
         var el = document.getElementById('loader');
         if (!el) return;
+        var seen = false;
+        try { seen = sessionStorage.getItem('ld-seen') === '1'; sessionStorage.setItem('ld-seen', '1'); } catch (e) {}
+        // The loading story plays once per visit. A refresh goes straight to the page.
+        if (seen) {
+          el.remove();
+          window.__loader = { skip: true, finish: function () { return Promise.resolve(); } };
+          return;
+        }
         var root = document.documentElement;
         root.classList.add('is-loading');
         var ar = root.lang === 'ar';
@@ -129,9 +137,7 @@
         var pctEl = el.querySelector('.ld-pct');
         var fill = el.querySelector('.ld-bar b');
         var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-        var seen = false;
-        try { seen = sessionStorage.getItem('ld-seen') === '1'; sessionStorage.setItem('ld-seen', '1'); } catch (e) {}
-        var minTime = reduced ? 0 : seen ? 700 : 2100;
+        var minTime = reduced ? 0 : 2100;
         var start = performance.now();
         var p = 0, target = 88, finishing = false, resolveGone, gone = new Promise(function (r) { resolveGone = r; });
         var lastStage = -1;

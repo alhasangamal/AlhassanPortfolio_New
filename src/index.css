@@ -185,7 +185,7 @@
   .dotrow {
     display: flex;
     justify-content: space-between;
-    align-items: flex-end;
+    align-items: flex-start;
     gap: 1rem;
     padding: 0.3rem 0 0.2rem;
     border-bottom: 1.5px dotted #9fb3d6;

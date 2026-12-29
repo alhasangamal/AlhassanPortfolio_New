@@ -182,6 +182,15 @@ export default function Assistant() {
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
+  // The label shows over the intro; further down it folds to the icon so it never covers a card.
+  const [folded, setFolded] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setFolded(window.scrollY > 200);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
   const reset = () => {
     abortRef.current?.abort();
     setMsgs([]);
@@ -206,12 +215,12 @@ export default function Assistant() {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-controls="assistant-panel"
-        className={`fixed bottom-4 end-4 z-40 flex items-center gap-2 rounded-full bg-ink p-3.5 sm:bottom-5 sm:end-5 sm:py-3 sm:pe-5 sm:ps-4 text-sm font-medium text-paper shadow-[0_10px_30px_-10px_rgb(0_0_0/0.5)] transition-all duration-300 hover:bg-accent hover:text-accentInk ${
+        className={`fixed bottom-4 end-4 z-40 flex items-center gap-2 rounded-full bg-ink p-3.5 sm:bottom-5 sm:end-5 ${folded ? '' : 'sm:py-3 sm:pe-5 sm:ps-4'} text-sm font-medium text-paper shadow-[0_10px_30px_-10px_rgb(0_0_0/0.5)] transition-all duration-300 hover:bg-accent hover:text-accentInk ${
           open ? 'pointer-events-none translate-y-4 opacity-0' : ''
         }`}
       >
-        <Sparkles size={16} />
-        <span className="sr-only sm:not-sr-only">{t('ai.open')}</span>
+        <Sparkles size={folded ? 20 : 16} />
+        <span className={folded ? 'sr-only' : 'sr-only sm:not-sr-only'}>{t('ai.open')}</span>
       </button>
 
       <section

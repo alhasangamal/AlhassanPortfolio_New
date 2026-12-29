@@ -716,7 +716,7 @@ export const projects: Project[] = [
     },
     category: 'dl',
     stack: ['Python', 'TensorFlow', 'OpenCV'],
-    image: '/img/work/asl.jpg',
+    image: '/img/work/asl.webp',
     links: { code: 'https://github.com/alhasangamal/Graduation-Project-ASL-and-some-worde' },
   },
   {
@@ -752,7 +752,7 @@ export const projects: Project[] = [
     },
     category: 'dl',
     stack: ['Python', 'MediaPipe', 'TensorFlow'],
-    image: '/img/work/head-pose.jpg',
+    image: '/img/work/head-pose.webp',
     links: { code: 'https://github.com/alhasangamal/Head-Pose-Estimation-Regrssion' },
   },
   {
@@ -764,7 +764,7 @@ export const projects: Project[] = [
     },
     category: 'ml',
     stack: ['Python', 'pandas', 'scikit-learn', 'seaborn'],
-    image: '/img/work/energy.jpg',
+    image: '/img/work/energy.webp',
     links: { code: 'https://github.com/alhasangamal/ApplianceEnergyPrediction' },
   },
   {
@@ -788,7 +788,7 @@ export const projects: Project[] = [
     },
     category: 'data-eng',
     stack: ['Python', 'BeautifulSoup', 'pandas', 'PostgreSQL'],
-    image: '/img/work/wuzzuf.jpg',
+    image: '/img/work/wuzzuf.webp',
     links: { code: 'https://github.com/alhasangamal/Wuzzuf_WebScraping' },
   },
   {
@@ -800,7 +800,7 @@ export const projects: Project[] = [
     },
     category: 'bi',
     stack: ['Python', 'Dash', 'Plotly', 'pandas'],
-    image: '/img/work/forbes.jpg',
+    image: '/img/work/forbes.webp',
     links: { code: 'https://github.com/alhasangamal/Forbes-World-s-Billionaires-List-2022-Dashboard' },
   },
   {
@@ -860,7 +860,7 @@ export const projects: Project[] = [
     },
     category: 'bi',
     stack: ['Power BI', 'DAX'],
-    image: '/img/work/it-service.png',
+    image: '/img/work/it-service.webp',
     links: { live: 'https://www.novypro.com/profile_about/alhasan-gamalmahmoud?Popup=memberProject&Data=1735322914815x209004651297971300' },
   },
   {
@@ -872,7 +872,7 @@ export const projects: Project[] = [
     },
     category: 'bi',
     stack: ['Power BI', 'DAX'],
-    image: '/img/work/lamborghini.png',
+    image: '/img/work/lamborghini.webp',
     links: { live: 'https://www.novypro.com/profile_about/alhasan-gamalmahmoud?Popup=memberProject&Data=1748170522260x954977498105262100' },
   },
   {
@@ -908,7 +908,7 @@ export const projects: Project[] = [
     },
     category: 'software',
     stack: ['C++', 'OOP'],
-    image: '/img/work/flight.png',
+    image: '/img/work/flight.webp',
     links: { code: 'https://github.com/alhasangamal/Flight-Reservation-system' },
   },
   {
@@ -920,7 +920,7 @@ export const projects: Project[] = [
     },
     category: 'software',
     stack: ['C', 'File I/O'],
-    image: '/img/work/bank.jpg',
+    image: '/img/work/bank.webp',
     links: { code: 'https://github.com/alhasangamal/Bank-System-Project' },
   },
   {
@@ -932,7 +932,7 @@ export const projects: Project[] = [
     },
     category: 'software',
     stack: ['MATLAB'],
-    image: '/img/work/matlab.jpg',
+    image: '/img/work/matlab.webp',
     links: { code: 'https://github.com/alhasangamal/image_processing' },
   },
 ];
@@ -972,10 +972,10 @@ export const gallery: GalleryItem[] = [
   { src: '/img/teaching/ncsi-02.webp', group: 'ncsi', caption: { en: 'Reading indicators for evidence-based policy', ar: 'قراءة المؤشرات لصنع سياسات مبنية على الأدلة' } },
   { src: '/img/teaching/ncsi-03.webp', group: 'ncsi', caption: { en: 'Demographics, education and labour-market indicators', ar: 'مؤشرات السكان والتعليم وسوق العمل' } },
   { src: '/img/teaching/ncsi-04.webp', group: 'ncsi', caption: { en: 'With the ministry team', ar: 'مع فريق الوزارة' } },
-  { src: '/img/teaching/salamair-01.jpg', group: 'salamair', caption: { en: 'Power BI workshop at SalamAir', ar: 'ورشة Power BI في طيران السلام' } },
-  { src: '/img/teaching/salamair-02.jpg', group: 'salamair', caption: { en: 'Building operational dashboards with the SalamAir team', ar: 'بناء لوحات تشغيلية مع فريق طيران السلام' } },
-  { src: '/img/teaching/salamair-03.jpg', group: 'salamair', caption: { en: 'SalamAir × Talent Arabia', ar: 'طيران السلام × Talent Arabia' } },
-  { src: '/img/teaching/iti-juniors.jpg', group: 'iti', caption: { en: 'AI for juniors at ITI', ar: 'الذكاء الاصطناعي للناشئين في ITI' } },
+  { src: '/img/teaching/salamair-01.webp', group: 'salamair', caption: { en: 'Power BI workshop at SalamAir', ar: 'ورشة Power BI في طيران السلام' } },
+  { src: '/img/teaching/salamair-02.webp', group: 'salamair', caption: { en: 'Building operational dashboards with the SalamAir team', ar: 'بناء لوحات تشغيلية مع فريق طيران السلام' } },
+  { src: '/img/teaching/salamair-03.webp', group: 'salamair', caption: { en: 'SalamAir × Talent Arabia', ar: 'طيران السلام × Talent Arabia' } },
+  { src: '/img/teaching/iti-juniors.webp', group: 'iti', caption: { en: 'AI for juniors at ITI', ar: 'الذكاء الاصطناعي للناشئين في ITI' } },
 ];
 
 export type Note = { date: string; title: L; excerpt: L; url: string };

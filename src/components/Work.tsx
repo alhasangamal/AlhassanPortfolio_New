@@ -61,7 +61,7 @@ export default function Work() {
                   <span className="lp-bezel block">
                     <span className="lp-screen clip-reveal block">
                       <span className="clip-zoom block h-full">
-                        <img src={p.image} alt="" loading="lazy" />
+                        <img loading="lazy" decoding="async" src={p.image} alt="" />
                       </span>
                     </span>
                   </span>
@@ -150,7 +150,7 @@ export default function Work() {
               <article className="ticket ticket-sm flex h-full flex-col">
                 {p.image && (
                   <button type="button" onClick={() => setSelected(p)} className="mb-4 block overflow-hidden rounded-sm bg-[#eef4ff]" aria-label={`${t('work.case')}: ${pick(p.title)}`}>
-                    <img src={p.image} alt="" loading="lazy" className="aspect-[16/9] w-full object-cover object-top transition-transform duration-700 hover:scale-105" />
+                    <img loading="lazy" decoding="async" src={p.image} alt="" className="aspect-[16/9] w-full object-cover object-top transition-transform duration-700 hover:scale-105" />
                   </button>
                 )}
                 <p className="text-[11.5px] font-bold uppercase tracking-[0.14em] text-[#46587c]">{pick(categories[p.category])}</p>

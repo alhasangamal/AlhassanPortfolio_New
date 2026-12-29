@@ -106,10 +106,10 @@ export default function Teaching() {
               >
                 <div className="aspect-[4/3] overflow-hidden bg-[#dfe4e1]">
                   <img
-                    src={g.src}
-                    alt={pick(g.caption)}
                     loading="lazy"
                     decoding="async"
+                    src={g.src}
+                    alt={pick(g.caption)}
                     className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   />
                 </div>
