@@ -514,6 +514,69 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'lahza-gold',
+    metrics: [
+      { value: '1,440', label: { en: 'price readings a day', ar: 'قراءة سعر يومياً' } },
+      { value: '2,555', label: { en: 'days of price history', ar: 'يوماً من الأسعار التاريخية' } },
+      { value: '24/7', label: { en: 'runs unattended', ar: 'يعمل تلقائياً' } },
+    ],
+    featured: true,
+    title: { en: 'Lahza — AI Gold Price Tracker', ar: 'لحظة بلحظة — متابعة الذهب بالذكاء الاصطناعي' },
+    summary: {
+      en: 'An end-to-end AI system that tracks gold prices in Egypt every minute, forecasts tomorrow’s price and explains whether the market leans towards buying or selling — through an interactive website and a public Telegram bot.',
+      ar: 'منظومة ذكاء اصطناعي متكاملة تتابع أسعار الذهب في مصر كل دقيقة، وتتوقع سعر الغد، وتشرح هل يميل السوق إلى الشراء أم البيع، عبر موقع تفاعلي وبوت تليجرام عام.',
+    },
+    context: { en: 'Personal project · 2026', ar: 'مشروع شخصي · 2026' },
+    category: 'ml',
+    stack: ['Python', 'LightGBM', 'FastAPI', 'scikit-learn', 'pandas', 'SQLite', 'APScheduler', 'WebGL', 'Telegram Bot API', 'Render'],
+    image: '/img/work/lahza-home.webp',
+    links: { live: 'https://lahza-gold.onrender.com/', code: 'https://github.com/alhasangamal/Gold-Price' },
+    caseStudy: {
+      problem: {
+        en: '“Should I buy gold now, or wait?” Prices in Egypt move every minute, the information is scattered across sites and groups, and technical analysis is written in jargon most people can’t read.',
+        ar: '«أشتري ذهباً الآن أم أنتظر؟» الأسعار في مصر تتحرك كل دقيقة، والمعلومات متفرقة بين المواقع والمجموعات، والتحليل الفني مكتوب بمصطلحات لا يفهمها أغلب الناس.',
+      },
+      approach: {
+        en: 'I built the whole pipeline: a scraper that runs every 60 seconds, a SQLite history going back to 2020, a LightGBM + ExtraTrees + Ridge ensemble tested walk-forward, and a −100 to +100 buy/sell score that gives its reasons in plain language.',
+        ar: 'بنيت المنظومة كاملة: أداة تسحب الأسعار كل 60 ثانية، وقاعدة بيانات SQLite تعود إلى 2020، ونماذج LightGBM وExtraTrees وRidge مجتمعة ومختبرة بطريقة Walk-forward، ومؤشر شراء/بيع من −100 إلى +100 يشرح أسبابه بلغة بسيطة.',
+      },
+      outcome: {
+        en: 'Live on the web and Telegram, with its accuracy shown openly: next-day direction right on about 56% of days, and the real price inside the forecast range on about 80%.',
+        ar: 'يعمل الآن على الويب وتليجرام، ويعرض دقته بوضوح: اتجاه الغد صحيح في حوالي 56% من الأيام، والسعر الفعلي داخل النطاق المتوقع في حوالي 80% منها.',
+      },
+    },
+    sections: [
+      {
+        title: { en: 'What it does', ar: 'ماذا يقدّم' },
+        items: [
+          { en: 'Live prices for 24k, 21k, 18k and 14k gold, the gold pound, the ounce and the dollar rate, refreshed every minute.', ar: 'أسعار مباشرة لعيارات 24 و21 و18 و14 والجنيه الذهب والأونصة والدولار، تتحدّث كل دقيقة.' },
+          { en: 'Market Scale: two LightGBM models plus technical factors, each with its weight and a one-sentence explanation.', ar: 'ميزان السوق: نموذجا LightGBM مع عوامل فنية، ولكل عامل وزنه وجملة بسيطة تشرحه.' },
+          { en: 'Next-day forecast shown as a range, not just a single number.', ar: 'توقع سعر الغد في صورة نطاق، لا رقم واحد فقط.' },
+          { en: 'Telegram bot (@gold_23_21_18_bot): hourly reports with charts, and replies to /now, /predict and /signal.', ar: 'بوت تليجرام (@gold_23_21_18_bot): تقارير كل ساعة برسوم بيانية، وردود على /now و/predict و/signal.' },
+          { en: 'Arabic website with a hand-drawn character that reacts to the market, interactive charts, a gold calculator, and light and dark modes.', ar: 'موقع عربي بشخصية مرسومة تتفاعل مع السوق، ورسوم تفاعلية، وحاسبة ذهب، ووضعين نهاري وليلي.' },
+          { en: 'An analytical tool, not investment advice.', ar: 'أداة تحليلية، وليست نصيحة استثمارية.' },
+        ],
+      },
+      {
+        title: { en: 'Technical challenges solved', ar: 'أبرز التحديات التقنية والحلول' },
+        items: [
+          { en: 'The first model (5 days ahead) had no edge over guessing in back-tests, so I dropped it and focused on the next day.', ar: 'أول نموذج (توقع 5 أيام) لم يتفوق على التخمين في الاختبارات، فاستبعدته وركّزت على اليوم التالي.' },
+          { en: 'Self-checking: it retrains every night, compares its forecasts with real prices and lowers its own confidence when accuracy drops.', ar: 'مراجعة ذاتية: يعيد التدريب كل ليلة، ويقارن توقعاته بالأسعار الفعلية، ويخفض ثقته بنفسه إذا تراجعت الدقة.' },
+          { en: 'The free server wipes its disk on restart, so data is backed up to GitHub every 10 minutes and restored automatically; an empty copy can never overwrite real data.', ar: 'الخادم المجاني يمسح القرص مع كل إعادة تشغيل، لذلك تُحفظ البيانات على GitHub كل 10 دقائق وتُستعاد تلقائياً، ولا يمكن لنسخة فارغة أن تستبدل البيانات الحقيقية.' },
+          { en: 'A newer library on the server broke the saved models; versions are now pinned and the model retrains itself if its file won’t load.', ar: 'نسخة أحدث من مكتبة على الخادم عطّلت النماذج المحفوظة، فثبّتُّ الإصدارات وأصبح النموذج يعيد تدريب نفسه إذا تعذّر فتح ملفه.' },
+          { en: '45 automated tests cover the bot, the reports and the backups.', ar: '45 اختباراً آلياً تغطي البوت والتقارير والنسخ الاحتياطي.' },
+        ],
+      },
+    ],
+    gallery: [
+      { src: '/img/work/lahza-scale.webp', caption: { en: 'Market Scale: buy or sell, and why', ar: 'ميزان السوق: شراء أم بيع، ولماذا' } },
+      { src: '/img/work/lahza-forecast.webp', caption: { en: 'Tomorrow’s price with its likely range', ar: 'سعر الغد مع النطاق المرجّح' } },
+      { src: '/img/work/lahza-chart.webp', caption: { en: 'Interactive price chart', ar: 'الرسم التفاعلي لحركة السعر' } },
+      { src: '/img/work/lahza-telegram.webp', caption: { en: 'Hourly chart sent by the Telegram bot', ar: 'الرسم الذي يرسله بوت تليجرام كل ساعة' } },
+      { src: '/img/work/lahza-dark.webp', caption: { en: 'The site in dark mode', ar: 'الموقع في الوضع الليلي' } },
+    ],
+  },
+  {
     id: 'women-oman',
     featured: true,
     title: { en: 'Women in the Sultanate of Oman', ar: 'المرأة في سلطنة عُمان' },
@@ -948,6 +1011,12 @@ export const diveCases: { id: string; title: L; key: L; line: L }[] = [
     title: { en: 'Kangaroo Soft', ar: 'Kangaroo Soft' },
     key: { en: '// cheque printing', ar: '// طباعة الصكوك' },
     line: { en: '— eight Oracle APEX apps running the full cheque life cycle for Wahda Bank, Libya.', ar: '— ثمانية تطبيقات Oracle APEX تدير دورة حياة الصكوك كاملة لمصرف الوحدة في ليبيا.' },
+  },
+  {
+    id: 'lahza-gold',
+    title: { en: 'Lahza Gold', ar: 'لحظة بلحظة' },
+    key: { en: '// ai gold tracker', ar: '// متابعة الذهب' },
+    line: { en: '— tracks gold in Egypt every minute, forecasts tomorrow and explains why.', ar: '— يتابع الذهب في مصر كل دقيقة، ويتوقع سعر الغد، ويشرح السبب.' },
   },
   {
     id: 'women-oman',

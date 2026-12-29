@@ -436,7 +436,7 @@
   inset-inline-end: calc(var(--n) * 32px);
   top: calc(var(--n) * 98px);
   width: calc(var(--n) * 348px);
-  padding: calc(var(--n) * 26px) calc(var(--n) * 34px) calc(var(--n) * 14px) calc(var(--n) * 44px);
+  padding: calc(var(--n) * 26px) calc(var(--n) * 34px) calc(var(--n) * 42px) calc(var(--n) * 44px);
   background: #fff;
   color: var(--dink);
   border-radius: calc(var(--n) * 24px);
