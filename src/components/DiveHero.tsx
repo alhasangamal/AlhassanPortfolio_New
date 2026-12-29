@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type Ref } from 'react';
 import { useLang } from '../i18n';
-import { categories, diveCases, person, projects, type L, type Project } from '../data/profile';
+import { categories, diveCases, experience, person, projects, type L, type Project } from '../data/profile';
 import ProjectDialog from './ProjectDialog';
 import { LogoMark } from './Logo';
 import './dive.css';
@@ -144,6 +144,8 @@ const Wordmark = ({ id, className, viewH = 260, y = 230, svgRef }: { id: string;
   </svg>
 );
 
+const employer = experience.find((j) => j.end === null);
+
 const Badge = () => (
   <div className="dv-badge">
     <div className="dv-strap" />
@@ -159,6 +161,12 @@ const Badge = () => (
         <LogoMark size={34} className="dv-card-mark" />
         <div className="role">ANALYTICS LEAD // AI TRAINER</div>
         <div className="ph" />
+        {employer && (
+          <div className="row co">
+            <span>COMPANY</span>
+            {employer.logo ? <img src={employer.logo} alt={employer.company.en} width={664} height={211} /> : <b>{employer.company.en.toUpperCase()}</b>}
+          </div>
+        )}
         {[
           ['NAME', 'A. GAMAL'],
           ['FOCUS', 'DATA & AI'],
