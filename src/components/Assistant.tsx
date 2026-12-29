@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { ArrowUp, RotateCcw, Sparkles, X } from 'lucide-react';
 import { useLang, type UIKey } from '../i18n';
-import { localAnswer } from '../lib/localAnswer';
+import { answer, type Topic } from '../lib/localAnswer';
 import { ASSISTANT_EVENT } from './assistantBus';
 
 type Msg = { role: 'user' | 'assistant'; content: string };
@@ -73,7 +73,8 @@ function Markdown({ text, onNavigate }: { text: string; onNavigate: () => void }
     }
   }
   flush();
-  return <div className="space-y-2">{blocks}</div>;
+  // The answer follows the question's language, which may differ from the page's.
+  return <div dir={/[\u0600-\u06FF]/.test(text) ? 'rtl' : 'ltr'} className="space-y-2">{blocks}</div>;
 }
 
 /* ---------- component ---------- */
@@ -91,6 +92,7 @@ export default function Assistant() {
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const abortRef = useRef<AbortController | null>(null);
   const msgsRef = useRef<Msg[]>([]);
+  const topicRef = useRef<Topic>(undefined);
   msgsRef.current = msgs;
 
   const scrollDown = () => requestAnimationFrame(() => listRef.current?.scrollTo({ top: listRef.current.scrollHeight }));
@@ -114,7 +116,9 @@ export default function Assistant() {
 
       const fallback = () => {
         setOffline(true);
-        setReply(localAnswer(q, lang));
+        const reply = answer(q, lang, topicRef.current);
+        topicRef.current = reply.topic;
+        setReply(reply.text);
       };
 
       if (offline) {
@@ -181,6 +185,7 @@ export default function Assistant() {
   const reset = () => {
     abortRef.current?.abort();
     setMsgs([]);
+    topicRef.current = undefined;
     setBusy(false);
     inputRef.current?.focus();
   };
@@ -255,7 +260,7 @@ export default function Assistant() {
           {msgs.map((m, i) =>
             m.role === 'user' ? (
               <div key={i} className="flex justify-end">
-                <p className="max-w-[85%] whitespace-pre-wrap bg-ink px-3.5 py-2 text-paper">{m.content}</p>
+                <p dir="auto" className="max-w-[85%] whitespace-pre-wrap bg-ink px-3.5 py-2 text-paper">{m.content}</p>
               </div>
             ) : (
               <div key={i} className={`text-ink2 ${busy && i === msgs.length - 1 && !m.content ? 'caret' : ''}`}>

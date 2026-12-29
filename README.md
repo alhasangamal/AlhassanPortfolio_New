@@ -63,7 +63,9 @@ Headline numbers (years of experience, employers, projects) are calculated from 
 
 ## Site assistant
 
-- By default the assistant answers **from the site data only** (`src/lib/localAnswer.ts`). This needs no server or API key. It recognises questions about the current role, contact details, hiring and availability, training, Power BI, projects, skills, education, location and languages, in English and Arabic. It never quotes prices or invents facts.
+- By default the assistant runs **in the visitor's browser**: no server, no API key, no cost per question. A small text classifier ([`src/lib/assistant/model.ts`](src/lib/assistant/model.ts)) works out what is being asked in English, Arabic or Egyptian Arabic, `entities.ts` finds the job, project or tool it is about, and the reply is written from `profile.ts` and `resume.ts` only, so it does not invent facts. It remembers the last topic for follow-up questions and never quotes prices.
+- New projects and jobs in `profile.ts` are picked up automatically. If it misunderstands a question, add a similar line to [`src/lib/assistant/examples.ts`](src/lib/assistant/examples.ts).
+- `npm run test:assistant` checks it against 227 visitor questions.
 - **Optional live AI.** To have Claude write the answers, set these in Vercel → Project → Settings → Environment Variables, then redeploy:
   - `VITE_ASSISTANT_LIVE=true`
   - `ANTHROPIC_API_KEY=…`
@@ -94,7 +96,9 @@ server/chat.ts              Claude request, rate limiting, input checks
 src/
   data/profile.ts           all content (EN + AR)
   data/knowledge.ts         turns profile data into assistant knowledge
-  lib/localAnswer.ts        site-data answer engine (default assistant)
+  data/resume.ts            CV facts used only by the assistant
+  lib/assistant/            the assistant's model, examples and name matching
+  lib/localAnswer.ts        writes the assistant's answers from the site data
   components/               DiveHero, Overview, Experience, Work, Teaching, Contact, Assistant…
   i18n.tsx                  UI strings + language / direction switch
   index.css                 design tokens, components, motion
